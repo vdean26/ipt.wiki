@@ -4,7 +4,7 @@
 
 # Tabla de contenidos
 + [[Introducción|IPT2ManualNotes.wiki#Introducción]]
-  + [[Acerca del IPT (Integrated Publishing Toolkit) de GBIF|IPT2ManualNotes.wiki#Acerca del IPT]]
+  + [[Acerca del IPT de GBIF|IPT2ManualNotes.wiki#Acerca del IPT de GBIF]]
   + [[¿Cómo usar este manual?|IPT2ManualNotes.wiki#¿Cómo usar este manual?]]
 + [[Guía de Instalación|IPT2ManualNotes.wiki#Guía de Instalación]]
   + [[Requerimientos|IPT2ManualNotes.wiki#Requerimientos]]
