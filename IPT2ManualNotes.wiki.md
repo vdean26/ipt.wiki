@@ -5,121 +5,123 @@
 # Tabla de contenidos
 + [[Introducción|IPT2ManualNotes.wiki#introducción]]
   + [[Acerca del IPT de GBIF|IPT2ManualNotes.wiki#acerca-del-IPT-de-GBIF]]
-  + [[¿Cómo usar este manual?|IPT2ManualNotes.wiki#¿Cómo usar este manual?]]
-+ [[Guía de Instalación|IPT2ManualNotes.wiki#Guía de Instalación]]
-  + [[Requerimientos|IPT2ManualNotes.wiki#Requerimientos]]
-    + [[Conexión a Internet|IPT2ManualNotes.wiki#Conexión a Internet]]
-    + [[URL fija|IPT2ManualNotes.wiki#URL fija]]
+  + [[¿Cómo usar este manual?|IPT2ManualNotes.wiki#¿Cómo-usar-este-manual?]]
++ [[Guía de Instalación|IPT2ManualNotes.wiki#Guía-de-Instalación]]
+  + [[Requerimientos|IPT2ManualNotes.wiki#requerimientos]]
+    + [[Conexión a Internet|IPT2ManualNotes.wiki#Conexión-a-Internet]]
+    + [[URL fija|IPT2ManualNotes.wiki#URL-fija]]
     + [[Memoria|IPT2ManualNotes.wiki#Memoria]]
-    + [[Espacio en disco|IPT2ManualNotes.wiki#Espacio en disco]]
-    + [[Java|IPT2ManualNotes.wiki#Java]]
-    + [[Contenedor de servlet|IPT2ManualNotes.wiki#Contenedor de servlet]]
-  + [[Instalación del IPT|IPT2ManualNotes.wiki#Instalación del IPT]]
-    + [[Preparar el Servidor|IPT2ManualNotes.wiki#Preparar el Servidor]]
-    + [[Descargar el IPT|IPT2ManualNotes.wiki#Descargar el IPT]]
-    + [[Desplegar el IPT en el contenedor de servlet|IPT2ManualNotes.wiki#Desplegar el IPT en el contenedor de servlet]]
-    + [[Ejecutar la aplicación del IPT|IPT2ManualNotes.wiki#ejecutar la Aplicación del IPT]]
-  + [[Configuración inicial del IPT|IPT2ManualNotes.wiki#Configuración inicial del IPT]]
-    + [[Configuración del IPT I|IPT2ManualNotes.wiki#Configuración del IPT I]]
-    + [[Configuración del IPT II|IPT2ManualNotes.wiki#Configuración del IPT II]]
-  + [[Reiniciar el IPT|IPT2ManualNotes.wiki#Reiniciar el IPT]]
-+ [[Guía de referencia rápida|IPT2ManualNotes.wiki#Guía de referencia rápida]]
-  + [[Antes de iniciar|IPT2ManualNotes.wiki#Antes de iniciar]]
-  + [[Características comunes|IPT2ManualNotes.wiki#Características comunes]]
-    + [[Controles de la interfaz del usuario|IPT2ManualNotes.wiki#Controles de la interfaz del usuario]]
-      + [[Carga de archivos|IPT2ManualNotes.wiki#Carga de archivos]]
-    + [[Controles que aparecen en todas las páginas|IPT2ManualNotes.wiki#Controles que aparecen en todas las páginas]]
-      + [[Encabezado|IPT2ManualNotes.wiki#Encabezado]]
-      + [[Pie de página|IPT2ManualNotes.wiki#Pie de página]]
-  + [[Menú de Inicio (visible para todos los usuarios)|IPT2ManualNotes.wiki#Menú de Inicio (visible para todos los usuarios)]]
-    + [[Tabla de recursos disponibles|IPT2ManualNotes.wiki#Tabla de recursos disponibles]]
+    + [[Espacio en disco|IPT2ManualNotes.wiki#Espacio-en-disco]]
+    + [[Java|IPT2ManualNotes.wiki#java]]
+    + [[Contenedor de servlet|IPT2ManualNotes.wiki#Contenedor-de-servlet]]
+  + [[Instalación del IPT|IPT2ManualNotes.wiki#Instalación-del-IPT]]
+    + [[Preparar el Servidor|IPT2ManualNotes.wiki#Preparar-el-Servidor]]
+    + [[Descargar el IPT|IPT2ManualNotes.wiki#Descargar-el-IPT]]
+    + [[Desplegar el IPT en el contenedor de servlet|IPT2ManualNotes.wiki#Desplegar-el-IPT-en-el-contenedor-de-servlet]]
+    + [[Ejecutar la aplicación del IPT|IPT2ManualNotes.wiki#ejecutar-la-Aplicación-del-IPT]]
+  + [[Configuración inicial del IPT|IPT2ManualNotes.wiki#Configuración-inicial-del-IPT]]
+    + [[Configuración del IPT I|IPT2ManualNotes.wiki#Configuración-del-IPT-I]]
+    + [[Configuración del IPT II|IPT2ManualNotes.wiki#Configuración-del-IPT-II]]
+  + [[Reiniciar el IPT|IPT2ManualNotes.wiki#Reiniciar-el-IPT]]
++ [[Guía de referencia rápida|IPT2ManualNotes.wiki#Guía-de-referencia-rápida]]
+  + [[Antes de iniciar|IPT2ManualNotes.wiki#Antes-de-iniciar]]
+  + [[Características comunes|IPT2ManualNotes.wiki#Características-comunes]]
+    + [[Controles de la interfaz del usuario|IPT2ManualNotes.wiki#Controles-de-la-interfaz-del-usuario]]
+      + [[Carga de archivos|IPT2ManualNotes.wiki#Carga-de-archivos]]
+    + [[Controles que aparecen en todas las páginas|IPT2ManualNotes.wiki#Controles-que-aparecen-en-todas-las-páginas]]
+      + [[Encabezado|IPT2ManualNotes.wiki#encabezado]]
+      + [[Pie de página|IPT2ManualNotes.wiki#Pie-de-página]]
+  + [[Menú de Inicio (visible para todos los usuarios)|IPT2ManualNotes.wiki#Menú-de-Inicio-(visible para todos los usuarios)]]
+    + [[Tabla de recursos disponibles|IPT2ManualNotes.wiki#Tabla-de-recursos-disponibles]]
     + [[RSS feed|IPT2ManualNotes.wiki#RSS-feed]]
-    + [[Inventario de Recursos registrados|IPT2ManualNotes.wiki#Inventario de Recursos registrados]]
-    + [[Página principal del Recurso|IPT2ManualNotes.wiki#Página principal del Recurso]]***
-      + [[Página de historial de versiones|IPT2ManualNotes.wiki#Página de historial de versiones]]
+    + [[Inventario de Recursos registrados|IPT2ManualNotes.wiki#Inventario-de-Recursos-registrados]]
+    + [[Página principal del Recurso|IPT2ManualNotes.wiki#Página-principal-del-Recurso]]***
+      + [[Página de historial de versiones|IPT2ManualNotes.wiki#Página-de-historial-de-versiones]]
   + [[Menú Gestión de Recursos (visible para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#Menú Gestión de Recursos (visible para usuarios con el rol Administrador)]]
-    + [[Tabla de Recursos que puede administrar|IPT2ManualNotes.wiki#Tabla de Recursos que puede administrar]]***
-    + [[Creación un Nuevo Recurso|IPT2ManualNotes.wiki#Crear un Nuevo Recurso]]
-      + [[Cargar un Archivo Darwin Core|IPT2ManualNotes.wiki#Cargar un Archivo Darwin Core]]
-      + [[Cargar una carpeta comprimida con un recurso IPT configurado|IPT2ManualNotes.wiki#Cargar una carpeta comprimida con un recurso IPT configurado]]
-      + [[Cargar un archivo de Metadatos|IPT2ManualNotes.wiki#Cargar un archivo de Metadatos]]
-    + [[Editar de un Recurso existente|IPT2ManualNotes.wiki#Editar de un Recurso existente]]
+    + [[Tabla de Recursos que puede administrar|IPT2ManualNotes.wiki#Tabla-de-Recursos-que-puede-administrar]]***
+    + [[Creación un Nuevo Recurso|IPT2ManualNotes.wiki#Crear-un-Nuevo-Recurso]]
+      + [[Cargar un Archivo Darwin Core|IPT2ManualNotes.wiki#Cargar-un-Archivo-Darwin-Core]]
+      + [[Cargar una carpeta comprimida con un recurso IPT configurado|IPT2ManualNotes.wiki#Cargar-una-carpeta-comprimida con-un-recurso-IPT-configurado]]
+      + [[Cargar un archivo de Metadatos|IPT2ManualNotes.wiki#Cargar-un-archivo-de-Metadatos]]
+    + [[Editar un Recurso existente|IPT2ManualNotes.wiki#Editar-un-Recurso-existente]]
     + [[Vista General del Recurso|IPT2ManualNotes.wiki#Vista General del Recurso]]
-      + [[Conjunto de datos|IPT2ManualNotes.wiki#Conjunto de datos]]
-        + [[Conjunto de datos desde un Archivo|IPT2ManualNotes.wiki#Archivo de conjunto de datos]]***
-        + [[Conjunto de datos desde una Bese de datos|IPT2ManualNotes.wiki#database-as-data-source]]***
-      + [[Mapeo Darwin Core|IPT2ManualNotes.wiki#Mapeo Darwin Core]]
-        + [[Página de vista general del Conjunto de datos|IPT2ManualNotes.wiki#Página de vista general del Conjunto de datos]]
-        + [[Página de vista general del Mapeo del Conjunto de datos|IPT2ManualNotes.wiki#Página de vista general del Mapeo del Conjunto de datos]]
-        + [[Página de Traducción del Valor|IPT2ManualNotes.wiki#Página de Traducción del Valor]]
-        + [[Página de Vocabulario Controlado|IPT2ManualNotes.wiki#Página de Vocabulario Controlado]]
-      + [[Metadatos|IPT2ManualNotes.wiki#Metadatos]]
-        + [[Metadatos Básicos|IPT2ManualNotes.wiki#Metadatos Básicos]]
-        + [[Cobertura Geográfica|IPT2ManualNotes.wiki#Cobertura Geográfica]]
-        + [[Cobertura Taxonómica|IPT2ManualNotes.wiki#Cobertura Taxonómica]]
-        + [[Cobertura Temporal|IPT2ManualNotes.wiki#Cobertura Temporal]]
-        + [[Palabras Clave|IPT2ManualNotes.wiki#Palabras Clave]]
-        + [[Partes Asociadas|IPT2ManualNotes.wiki#Partes Asociadas]]
-        + [[Datos del Proyecto|IPT2ManualNotes.wiki#Datos del Proyecto]]
-        + [[Métodos de Muestreo|IPT2ManualNotes.wiki#Métodos de Muestreo]]
-        + [[Referencias|IPT2ManualNotes.wiki#Referencias]]
-        + [[Datos de la Colección|IPT2ManualNotes.wiki#Datos de la Colección]]
-        + [[Enlaces Externos|IPT2ManualNotes.wiki#Enlaces Externos]]
-        + [[Metadatos Adicionales|IPT2ManualNotes.wiki#Metadatos Adicionales]]
-      + [[Versiones del Archivo Darwin Core|IPT2ManualNotes.wiki#Versiones del Archivo Darwin Core]]
-      + [[Visibilidad|IPT2ManualNotes.wiki#Visibilidad]]
-      + [[Migración de un Recurso|IPT2ManualNotes.wiki#Migración de un Recurso]]
-      + [[Administrador del Recurso|IPT2ManualNotes.wiki#Administrador del Recurso]]***
-      + [[Eliminar un Recurso|IPT2ManualNotes.wiki#Eliminar un Recurso]]
-  + [[Menú Administración (visible únicamente para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#Menú Administración (visible únicamente para usuarios con el rol Administrador)]]-----------
-    + [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#Configuración de las opciones del IPT]]
-    + [[Publicar todos los Recursos|IPT2ManualNotes.wiki#Publicar todos los Recursos]]
-    + [[Configurar Cuentas de Usuario|IPT2ManualNotes.wiki#Configurar Cuentas de Usuario]]
-      + [[Crear un Nuevo Usuario|IPT2ManualNotes.wiki#Crear un Nuevo Usuario]]
-      + [[Modificar un Usuario existente|IPT2ManualNotes.wiki#Modificar un Usuario existente]]
-      + [[Eliminar un Usuario|IPT2ManualNotes.wiki#Eliminar un Usuario]]
-  + [[Configurar opciones del Registro GBIF|IPT2ManualNotes.wiki#Configurar opciones del Registro GBIF]]
-  + [[Editar el Registro GBIF|IPT2ManualNotes.wiki#Editar el Registro GBIF]]
-  + [[Configurar Organizaciones|IPT2ManualNotes.wiki#Configurar Organizaciones]]
-    + [[Editar una Organización|IPT2ManualNotes.wiki#Editar una Organización]]
-    + [[Agregar una Organización|IPT2ManualNotes.wiki#Agregar una Organización]]***
-  + [[Configurar Estándares y Extensiones|IPT2ManualNotes.wiki#Configurar Estándares y Extensiones]]
-    + [[Sincronizar Extensiones y Vocabularios|IPT2ManualNotes.wiki#Sincronizar Extensiones y Vocabularios]]
-    + [[Ver detalles de una Extensión|IPT2ManualNotes.wiki#Ver detalles de una Extensión]]
-    + [[Instalar una Extensión|IPT2ManualNotes.wiki#Instalar una Extensión]]
-    + [[Eliminar una Extensión|IPT2ManualNotes.wiki#Eliminar una Extensión]]
-    + [[Actualizar una Extensión|IPT2ManualNotes.wiki#Actualizar una Extensión]]
-  + [[Ver actividad del Sistema del IPT|IPT2ManualNotes.wiki#Ver actividad del Sistema del IPT]]
-  + [[Menú Acerca de (visible para todos los usuarios)|IPT2ManualNotes.wiki#Menú Acerca de (visible para todos los usuarios)]]
-+ [[Acerca del IPT|IPT2ManualNotes.wiki#Acerca del IPT]]
-  + [[Referencias|IPT2ManualNotes.wiki#Referencias]]
-  + [[Derechos de Autor|IPT2ManualNotes.wiki#Derechos de Autor]]
-  + [[Licencia|IPT2ManualNotes.wiki#Licencia]]
-+ [[Recursos|IPT2ManualNotes.wiki#Recursos]]
-  + [[Documentación de un Archivo Darwin Core|IPT2ManualNotes.wiki#Documentación de un Archivo Darwin Core]]
-  + [[Mesa de Ayuda GBIF|IPT2ManualNotes.wiki#Mesa de Ayuda GBIF]]
-  + [[Registro GBIF|IPT2ManualNotes.wiki#Registro GBIF]]
-  + [[Sitio del Código IPT|IPT2ManualNotes.wiki#Sitio del Código IPT]]
-  + [[Documentación para Desarrolladores del IPT|IPT2ManualNotes.wiki#Documentación para Desarrolladores del IPT]]
-  + [[Grupo de expertos del IPT en el sitio web de la Comunidad GBIF|IPT2ManualNotes.wiki#Grupo de expertos del IPT en el sitio web de la Comunidad GBIF]]***
-  + [[Seguimiento a problemas del IPT|IPT2ManualNotes.wiki#Seguimiento a problemas del IPT]]
-  + [[Lista de correos del IPT|IPT2ManualNotes.wiki#Lista de correos del IPT]]
-  + [[Preparación del servidor del IPT|IPT2ManualNotes.wiki#Preparación del servidor del IPT]]
-  + [[Bases de Datos soportadas por el IPT|IPT2ManualNotes.wiki#Bases de Datos soportadas por el IPT]]
-  + [[Instalación de Prueba del IPT|IPT2ManualNotes.wiki#Instalación de Prueba del IPT]]
-+ [[Referencias|IPT2ManualNotes.wiki#Referencias]]
-+ [[Glosario|IPT2ManualNotes.wiki#Glosario]]
+      + [[Conjunto de datos|IPT2ManualNotes.wiki#Conjunto-de-datos]]
+        + [[Conjunto de datos desde un Archivo|IPT2ManualNotes.wiki#Archivo-de-conjunto-de-datos]]***
+        + [[Conjunto de datos desde una Bese de datos|IPT2ManualNotes.wiki#Conjunto-de-datos-desde-una-Bese-de-datos]]***
+      + [[Mapeo Darwin Core|IPT2ManualNotes.wiki#Mapeo-Darwin-Core]]
+        + [[Página de vista general del Conjunto de datos|IPT2ManualNotes.wiki#Página-de-vista-general-del-Conjunto-de-datos]]
+        + [[Página de vista general del Mapeo del Conjunto de datos|IPT2ManualNotes.wiki#Página-de-vista-general-del-Mapeo-del-Conjunto-de-datos]]
+        + [[Página de Traducción del Valor|IPT2ManualNotes.wiki#Página de-Traducción-del-Valor]]
+        + [[Página de Vocabulario Controlado|IPT2ManualNotes.wiki#Página-de-Vocabulario-Controlado]]
+      + [[Metadatos|IPT2ManualNotes.wiki#metadatos]]
+        + [[Metadatos Básicos|IPT2ManualNotes.wiki#Metadatos-Básicos]]
+        + [[Cobertura Geográfica|IPT2ManualNotes.wiki#Cobertura-Geográfica]]
+        + [[Cobertura Taxonómica|IPT2ManualNotes.wiki#Cobertura-Taxonómica]]
+        + [[Cobertura Temporal|IPT2ManualNotes.wiki#Cobertura-Temporal]]
+        + [[Palabras Clave|IPT2ManualNotes.wiki#Palabras-Clave]]
+        + [[Partes Asociadas|IPT2ManualNotes.wiki#Partes-Asociadas]]
+        + [[Datos del Proyecto|IPT2ManualNotes.wiki#Datos-del-Proyecto]]
+        + [[Métodos de Muestreo|IPT2ManualNotes.wiki#Métodos-de-Muestreo]]
+        + [[Referencias|IPT2ManualNotes.wiki#referencias]]
+        + [[Datos de la Colección|IPT2ManualNotes.wiki#Datos-de-la-Colección]]
+        + [[Enlaces Externos|IPT2ManualNotes.wiki#Enlaces-Externos]]
+        + [[Metadatos Adicionales|IPT2ManualNotes.wiki#Metadatos-Adicionales]]
+      + [[Versiones del Archivo Darwin Core|IPT2ManualNotes.wiki#Versiones-del-Archivo-Darwin-Core]]
+      + [[Visibilidad|IPT2ManualNotes.wiki#visibilidad]]
+      + [[Migración de un Recurso|IPT2ManualNotes.wiki#Migración-de-un-Recurso]]
+      + [[Administrador del Recurso|IPT2ManualNotes.wiki#Administrador-del-Recurso]]***
+      + [[Eliminar un Recurso|IPT2ManualNotes.wiki#Eliminar-un-Recurso]]
+  + [[Menú Administración (visible únicamente para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#Menú-Administración (visible únicamente para usuarios con el rol Administrador)]]
+    + [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#Configuración-de-las-opciones-del-IPT]]
+    + [[Publicar todos los Recursos|IPT2ManualNotes.wiki#Publicar-todos-los-Recursos]]
+    + [[Configurar Cuentas de Usuario|IPT2ManualNotes.wiki#Configurar-Cuentas-de-Usuario]]
+      + [[Crear un Nuevo Usuario|IPT2ManualNotes.wiki#Crear-un-Nuevo-Usuario]]
+      + [[Modificar un Usuario existente|IPT2ManualNotes.wiki#Modificar-un-Usuario-existente]]
+      + [[Eliminar un Usuario|IPT2ManualNotes.wiki#Eliminar-un-Usuario]]
+  + [[Configurar opciones del Registro GBIF|IPT2ManualNotes.wiki#Configurar-opciones-del-Registro-GBIF]]
+  + [[Editar el Registro GBIF|IPT2ManualNotes.wiki#Editar-el-Registro-GBIF]]
+  + [[Configurar Organizaciones|IPT2ManualNotes.wiki#Configurar-Organizaciones]]
+    + [[Editar una Organización|IPT2ManualNotes.wiki#Editar-una-Organización]]
+    + [[Agregar una Organización|IPT2ManualNotes.wiki#Agregar-una-Organización]]***
+  + [[Configurar Estándares y Extensiones|IPT2ManualNotes.wiki#Configurar-Estándares-y-Extensiones]]
+    + [[Sincronizar Extensiones y Vocabularios|IPT2ManualNotes.wiki#Sincronizar-Extensiones-y-Vocabularios]]
+    + [[Ver detalles de una Extensión|IPT2ManualNotes.wiki#Ver-detalles-de-una-Extensión]]
+    + [[Instalar una Extensión|IPT2ManualNotes.wiki#Instalar-una-Extensión]]
+    + [[Eliminar una Extensión|IPT2ManualNotes.wiki#Eliminar-una-Extensión]]
+    + [[Actualizar una Extensión|IPT2ManualNotes.wiki#Actualizar-una-Extensión]]
+  + [[Ver actividad del Sistema del IPT|IPT2ManualNotes.wiki#Ver-actividad-del-Sistema-del-IPT]]
+  + [[Menú Acerca de (visible para todos los usuarios)|IPT2ManualNotes.wiki#Menú-Acerca-de (visible para todos los usuarios)]]
++ [[Acerca del IPT|IPT2ManualNotes.wiki#Acerca-del-IPT]]
+  + [[¿Cómo citar este manual?|IPT2ManualNotes.wiki#Cómo-citar-este-manual?]]
+  + [[Derechos de Autor|IPT2ManualNotes.wiki#Derechos-de-Autor]]
+  + [[Licencia|IPT2ManualNotes.wiki#licencia]]
++ [[Recursos|IPT2ManualNotes.wiki#recursos]]
+  + [[Documentación de un Archivo Darwin Core|IPT2ManualNotes.wiki#Documentación-de-un-Archivo-Darwin-Core]]
+  + [[Mesa de Ayuda GBIF|IPT2ManualNotes.wiki#Mesa-de-Ayuda-GBIF]]
+  + [[Registro GBIF|IPT2ManualNotes.wiki#Registro-GBIF]]
+  + [[Sitio del Código IPT|IPT2ManualNotes.wiki#Sitio-del-Código-IPT]]
+  + [[Documentación para Desarrolladores del IPT|IPT2ManualNotes.wiki#Documentación-para-Desarrolladores-del-IPT]]
+  + [[Grupo de expertos del IPT en el sitio web de la Comunidad GBIF|IPT2ManualNotes.wiki#Grupo-de-expertos-del-IPT-en-el sitio-web-de-la-Comunidad-GBIF]]***
+  + [[Seguimiento a problemas del IPT|IPT2ManualNotes.wiki#Seguimiento-a-problemas-del-IPT]]
+  + [[Lista de correos del IPT|IPT2ManualNotes.wiki#Lista-de-correos-del-IPT]]
+  + [[Preparación del servidor del IPT|IPT2ManualNotes.wiki#Preparación-del-servidor-del-IPT]]
+  + [[Bases de Datos soportadas por el IPT|IPT2ManualNotes.wiki#Bases-de-Datos-soportadas-por-el-IPT]]
+  + [[Instalación de Prueba del IPT|IPT2ManualNotes.wiki#Instalación-de-Prueba-del-IPT]]
++ [[Referencias|IPT2ManualNotes.wiki#referencias]]
++ [[Glosario|IPT2ManualNotes.wiki#glosario]]
 
 ---
 
 # [[Introducción|IPT2ManualNotes.wiki#introducción]]
-## Acerca del IPT de GBIF
-El Integrated Publishing Toolkit (IPT) de GBIF es una aplicación web de código abierto, disponible de forma gratuita, que facilita compartir tres tipos de información sobre biodiversidad: 
+
+## [[Acerca del IPT de GBIF|IPT2ManualNotes.wiki#acerca-del-IPT-de-GBIF]]
+
+El Integrated Publishing Toolkit (IPT) de GBIF es una aplicación web de código abierto, disponible de forma gratuita, que facilita compartir cuatro tipos de información sobre biodiversidad: 
 
 1. Datos primarios sobre registros biológicos
 2. Listas de chequeo taxonómico
-3. sampling event data***
-4. Metadatos sobre los conjuntos de datos.***
+3. Datos de Eventos de muestreo
+4. Metadatos de conjuntos de datos
 
 Una instancia del IPT, así como los datos y metadatos registrados a través del mismo, están conectados al Sistema Global de Descubrimiento de Recursos sobre Biodiversidad (GBRDS, conocido también como el Registro GBIF), indexados por consulta a través de la red y el portal GBIF, y disponibles para uso público. Puede encontrar más información sobre el IPT de GBIF en http://www.gbif.org/informatics/infrastructure/publishing/.
 
@@ -128,47 +130,49 @@ Fundada y financiada por los gobiernos en el año 2001, la Infraestructura Mundi
 Múltiples factores han servido como motivación para que GBIF lidere el desarrollo del IPT:
   * Las limitaciones de aplicaciones y protocolos anteriores (DiGIR, TAPIR, ABCD) para publicar y transferir fácilmente conjuntos de datos de gran tamaño;
   * La necesidad de reducir la carga en los servidores de los publicadores y de GBIF durante el proceso de indexación. Esto se debe a que el proceso de indexación desde DiGIR, TAPIR, o BioCASE se convierte en una carga pesada debido a las interacciones requerimiento-respuesta HTTP repetidas;
-  * the need to speed up the process of indexing biodiversity occurrence datasets;
-  * the need to offer additional benefits and services to the data publishers to encourage data publication;
-  * the lack of appropriate tools to publish certain types of biodiversity data, such as names checklists and data set metadata.
+  * La necesidad de agilizar el proceso de indexación de los conjuntos de datos sobre biodiversidad;
+  * La necesidad de ofrecer beneficios y servicios adicionales a los publicadores de datos para incentivar la publicación;
+  * La carencia de herramientas apropiadas para la publicación de determinado tipo de datos sobre biodiversidad, tales como nombres, listas de chequeo y metadatos.
 
-## ¿Cómo usar este manual?
+## [[¿Cómo usar este manual?|IPT2ManualNotes.wiki#¿Cómo-usar-este-manual?]]
 Este manual consta de tres componentes principales: una introducción con información de contexto, una serie de tutoriales y una completa guía de referencia, incluyendo la sección "Guía de Instalación" y unas secciones que describen detalladamente los diferentes elementos de la herramienta.
 
 Se invita a todos los usuarios a revisar esta sección introductoria y a que posteriormente, dependiendo del papel que cumplan en la instalación del IPT, se dirijan a las secciones específicas. El IPT (y este manual) distingue tres tipos de usuarios:
 
-  * **Administradores**: a cargo de la instalación y configuración del IPT. Estos usuarios podrán hacer cambios a cualquier instancia del IPT. Los administradores deberán remitirse a las secciones "Guía de Instalación" y "Menú Administración" de la "Guía de Referencia Rápida".
-  * **Administradores de recursos**: tienen la posibilidad de crear, editar, eliminar y manejar los recursos (conjuntos de datos y metadatos). Dependiendo de los ajustes, estos usuarios pueden tener o no, derechos de registro para publicar recursos a través de la red de GBIF. Los administradores de recursos deberán consultar los diferentes tutoriales, dependiendo del tipo de datos que deban administrar (metadatos, registros biológicos, tipos especiales de datos a través de extensiones, etc.). El "Menú Gestión de Recursos" en la "Guía de Referencia Rápida" también será útil para los administradores de recursos.
-  * **Usuarios básicos**: sólo podrán navegar a través de los recursos publicados en una instalación del IPT. En futuras versiones del IPT, estos usuarios adquirirán derechos adicionales. Para los usuarios básicos, el IPT funcionará como una aplicación web sencilla, de manera que no se incluirá una explicación más detallada en este manual.
+  * **Administradores**: A cargo de la instalación y configuración del IPT. Estos usuarios podrán hacer cambios a cualquier instancia del IPT. Los administradores deberán remitirse a las secciones "Guía de Instalación" y "Menú Administración" de la "Guía de Referencia Rápida".
+  * **Administradores de recursos**: Tienen la posibilidad de crear, editar, eliminar y manejar los recursos (conjuntos de datos y metadatos). Dependiendo de los ajustes, estos usuarios pueden tener o no, derechos de registro para publicar recursos a través de la red de GBIF. Los administradores de recursos deberán consultar los diferentes tutoriales, dependiendo del tipo de datos que deban administrar (metadatos, registros biológicos, tipos especiales de datos a través de extensiones, etc.). El "Menú Gestión de Recursos" en la "Guía de Referencia Rápida" también será útil para los administradores de recursos.
+  * **Usuarios básicos**: Sólo podrán navegar a través de los recursos publicados en una instalación del IPT. En futuras versiones del IPT, estos usuarios adquirirán derechos adicionales. Para los usuarios básicos, el IPT funcionará como una aplicación web sencilla, de manera que no se incluirá una explicación más detallada en este manual.
 
 
 ---
 
-# Guía de instalación
+# [[Guía de Instalación|IPT2ManualNotes.wiki#Guía-de-Instalación]]
 Esta "Guía de Instalación" está dirigida a aquellos interesados quienes por primera vez, instalarán y ejecutarán una instancia IPT. Si desea ver una instalación funcional del IPT, puede utilizar el ejemplo de prueba para el público de la última versión general en http://ipt.gbif.org/. De ser así, deberán consultar la "Guía de Referencia Rápida" para obtener detalles sobre cómo utilizar las pantallas que visualizarán. Los desarrolladores que deseen trabajar con la última revisión del código fuente deberán consultar la sección “Desarrolladores” del sitio de la wiki del IPT de GBIF en Google Code (http://code.google.com/p/gbif-providertoolkit/wiki/HowToContribute).
-## Requerimientos
-### Conexión a Internet
+## [[Requerimientos|IPT2ManualNotes.wiki#requerimientos]]
+### [[Conexión a Internet|IPT2ManualNotes.wiki#Conexión-a-Internet]]
 El IPT está diseñado bajo el supuesto que el servidor desde el cual se ejecuta, cuenta con una conexión constante a Internet. Aunque muchas de las funciones del IPT trabajan incluso cuando no hay conexión, algunos aspectos del IPT (registro en GBIF, instalación de una extensión, vocabularios controlados, y bases de datos externas para datos de origen), requieren comunicación con recursos externos de Internet. Desde la perspectiva de la administración del IPT, la velocidad de la conexión a Internet sólo afecta a este tipo de comunicaciones. El acceso a la aplicación web del IPT y sus servicios por fuera de una intranet local, también requiere conectividad constante, y una conexión lenta puede tener efectos adversos sobre estos aspectos, sobre todo cuando se transfieran conjuntos de datos de gran tamaño.
-### URL Estable
+### [[URL fija|IPT2ManualNotes.wiki#URL-fija]]
 A pesar de que puede ser utilizado simplemente como una herramienta para generar archivos Darwin Core (ver http://rs.tdwg.org/dwc/terms/guides/text/), el IPT fue diseñado para ser una aplicación y un servicio web de descubrimiento y acceso. Para apoyar esta funcionalidad, el servidor en el que está instalado el IPT debe facilitar el acceso a las aplicaciones y servicios a través de una URL estable.
-### Memoria
+### [[Memoria|IPT2ManualNotes.wiki#Memoria]]
 El servidor que aloja la instalación del IPT debe tener como mínimo, 256 MB de memoria RAM disponibles para la aplicación.
-### Espacio en Disco
+### [[Espacio en disco|IPT2ManualNotes.wiki#Espacio-en-disco]]
 El espacio requerido por la aplicación del IPT es menor a 20 MB. El contenido del directorio de datos del IPT después de la instalación, requiere menos de 1 MB de almacenamiento en disco, generados por el IPT. No obstante, el contenido del directorio de datos crecerá a medida que se creen recursos, y requerirá un espacio equivalente al tamaño de los archivos o tablas que contienen los conjuntos de datos importados. Una estimación razonable para el tamaño de un conjunto de datos relativamente nutrido, es de un kilobyte por registro. El uso normal del IPT anexa información a los archivos de registro, que crecerán con el tiempo, pero que generalmente requieren un mínimo espacio en disco.
-### Java
+### [[Java|IPT2ManualNotes.wiki#java]]
 El servidor que aloja el IPT debe tener una versión de Java 6 o más reciente, instalada y en funcionamiento antes de la instalación del IPT.
-### Contenedor de Servlets
+### [[Contenedor de servlet|IPT2ManualNotes.wiki#Contenedor-de-servlet]]
 La aplicación IPT viene empaquetada con Jetty y por lo tanto no requiere un contenedor de servlets adicional. No obstante, el IPT puede ser desplegado en otro contenedor de servlets (por ejemplo Tomcat) que ya esté en uso. Información acerca de cómo utilizar diferentes contenedores de servlets con el IPT, se puede encontrar en http://code.google.com/p/gbif-providertoolkit/wiki/IPTServerPreparation.
-## Instalación del IPT
-### Preparar el Servidor
+
+
+## [[Instalación del IPT|IPT2ManualNotes.wiki#Instalación-del-IPT]]
+### [[Preparar el Servidor|IPT2ManualNotes.wiki#Preparar-el-Servidor]]
 Antes de instalar el IPT, asegúrese de que el servidor previsto para el alojamiento cumpla con las especificaciones mínimas que se describen en las secciones del capítulo de "Requerimientos".
-### Descargar el IPT
+### [[Descargar el IPT|IPT2ManualNotes.wiki#Descargar-el-IPT]]
 La última versión del software del IPT está disponible para su descarga como un archivo con el nombre ipt.war en http://code.google.com/p/gbif-providertoolkit/downloads/list. Se deberá descargar este archivo en el servidor en el que se ejecutará el IPT. Los desarrolladores o quienes deseen utilizar la última revisión del código fuente, deberán consultar la sección “Desarrolladores” del sitio de la wiki del IPT de GBIF en Google Code http://code.google.com/p/gbif-providertoolkit/wiki/HowToContribute.
-### Desplegar el IPT en el Contenedor de Servlets
+### [[Desplegar el IPT en el contenedor de servlet|IPT2ManualNotes.wiki#Desplegar-el-IPT-en-el-contenedor-de-servlet]]
 Siga el proceso habitual para desplegar una aplicación web en un contenedor de servlets. Una página wiki con mayor información acerca de instalaciones específicas está disponible en http://code.google.com/p/gbif-providertoolkit/wiki/IPTServerPreparation.
-### Ejecutar la aplicación del IPT
+### [[Ejecutar la aplicación del IPT|IPT2ManualNotes.wiki#ejecutar-la-Aplicación-del-IPT]]
 Un despliegue exitoso del IPT en el contenedor de servlets, hará que el IPT esté disponible a través de un buscador web en una URL determinada por la URL base del servlet, seguida de /ipt (por ejemplo, http://localhost:8080/ipt). Si la instalación fue exitosa, la página de inicio de la configuración del IPT aparecerá en un buscador utilizando la URL del IPT.
-## Configuración Inicial del IPT
+## [[Configuración inicial del IPT|IPT2ManualNotes.wiki#Configuración-inicial-del-IPT]]
 ### Configuración del IPT I
 La primera vez que el IPT sea ejecutado, se presentarán unos pasos simples para preparar el IPT para su uso. La página de instalación del IPT (ver imagen de la pantalla a continuación) es la primera de dos páginas de instalación y requiere una ubicación en la que se puedan almacenar los datos para la instalación del IPT. El formato de la ubicación introducida en la página debe cumplir con el estándar para una ruta absoluta a un directorio en el sistema operativo en el que está instalado el IPT, este formato no soporta rutas relativas. Por ejemplo, utilice una ruta como "c:\datadir" para entornos Windows o "/usr /datadir" para entornos Unix y MacOSX. El IPT debe tener permiso de escritura en la ubicación seleccionada. Si lo tiene, la ruta se puede introducir en el cuadro de texto y luego hacer clic en el botón "Guardar", con lo cual se creará el directorio en caso de que este no exista. Es posible crear primero el directorio de datos con los permisos de escritura adecuados, y a continuación introducir la ruta absoluta al directorio en el cuadro de texto y hacer clic en el botón "Guardar".
 
