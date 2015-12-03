@@ -1,5 +1,5 @@
 + [[Release Notes|IPTReleaseNotes23.wiki]]
-+ [[Manual de Usuario|IPT2ManualNotes ES.wiki]]
++ [[Manual del Usuario del IPT|IPT2ManualNotes ES.wiki]]
     - [[Table of Contents|IPT2ManualNotes.wiki#table-of-contents]]
     - [[Getting Started Guide|IPT2ManualNotes.wiki#getting-started-guide]]
     - [[Quick Reference Guide|IPT2ManualNotes.wiki#quick-reference-guide]]
