@@ -1,4 +1,4 @@
-# Manual del usuario del IPT
+# Manual del Usuario del IPT
 
 **Versión del IPT: 2.3**
 
@@ -32,18 +32,18 @@
       + [[Encabezado|IPT2ManualNotes.wiki#Encabezado]]
       + [[Pie de página|IPT2ManualNotes.wiki#Pie de página]]
   + [[Menú de Inicio (visible para todos los usuarios)|IPT2ManualNotes.wiki#Menú de Inicio (visible para todos los usuarios)]]
-    + [[Tabla de recursos públicos|IPT2ManualNotes.wiki#Tabla de recursos públicos]]
+    + [[Tabla de recursos disponibles|IPT2ManualNotes.wiki#Tabla de recursos disponibles]]
     + [[RSS feed|IPT2ManualNotes.wiki#RSS-feed]]
-    + [[Inventario de Recursos Registrados|IPT2ManualNotes.wiki#Inventario de Recursos Registrados]]
+    + [[Inventario de Recursos registrados|IPT2ManualNotes.wiki#Inventario de Recursos registrados]]
     + [[Página principal del Recurso|IPT2ManualNotes.wiki#Página principal del Recurso]]***
       + [[Página de historial de versiones|IPT2ManualNotes.wiki#Página de historial de versiones]]
   + [[Menú Gestión de Recursos (visible para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#Menú Gestión de Recursos (visible para usuarios con el rol Administrador)]]
     + [[Tabla de Recursos que puede administrar|IPT2ManualNotes.wiki#Tabla de Recursos que puede administrar]]***
-    + [[Creación de un Nuevo Recurso|IPT2ManualNotes.wiki#Creación de un Nuevo Recurso]]
+    + [[Creación un Nuevo Recurso|IPT2ManualNotes.wiki#Crear un Nuevo Recurso]]
       + [[Cargar un Archivo Darwin Core|IPT2ManualNotes.wiki#Cargar un Archivo Darwin Core]]
       + [[Cargar una carpeta comprimida con un recurso IPT configurado|IPT2ManualNotes.wiki#Cargar una carpeta comprimida con un recurso IPT configurado]]
       + [[Cargar un archivo de Metadatos|IPT2ManualNotes.wiki#Cargar un archivo de Metadatos]]
-    + [[Edición de un Recurso existente|IPT2ManualNotes.wiki#Edición de un Recurso existente]]
+    + [[Editar de un Recurso existente|IPT2ManualNotes.wiki#Editar de un Recurso existente]]
     + [[Vista General del Recurso|IPT2ManualNotes.wiki#Vista General del Recurso]]
       + [[Conjunto de datos|IPT2ManualNotes.wiki#Conjunto de datos]]
         + [[Conjunto de datos desde un Archivo|IPT2ManualNotes.wiki#Archivo de conjunto de datos]]***
@@ -76,9 +76,9 @@
     + [[Publicar todos los Recursos|IPT2ManualNotes.wiki#Publicar todos los Recursos]]
     + [[Configurar Cuentas de Usuario|IPT2ManualNotes.wiki#Configurar Cuentas de Usuario]]
       + [[Crear un Nuevo Usuario|IPT2ManualNotes.wiki#Crear un Nuevo Usuario]]
-      + [[Modificar un Usuario Existente|IPT2ManualNotes.wiki#Modificar un Usuario Existente]]
+      + [[Modificar un Usuario existente|IPT2ManualNotes.wiki#Modificar un Usuario existente]]
       + [[Eliminar un Usuario|IPT2ManualNotes.wiki#Eliminar un Usuario]]
-  + [[Configurar opciones para el Registro GBIF|IPT2ManualNotes.wiki#Configurar opciones para el Registro GBIF]]
+  + [[Configurar opciones del Registro GBIF|IPT2ManualNotes.wiki#Configurar opciones del Registro GBIF]]
   + [[Editar el Registro GBIF|IPT2ManualNotes.wiki#Editar el Registro GBIF]]
   + [[Configurar Organizaciones|IPT2ManualNotes.wiki#Configurar Organizaciones]]
     + [[Editar una Organización|IPT2ManualNotes.wiki#Editar una Organización]]
@@ -92,7 +92,7 @@
   + [[Ver actividad del Sistema del IPT|IPT2ManualNotes.wiki#Ver actividad del Sistema del IPT]]
   + [[Menú Acerca de (visible para todos los usuarios)|IPT2ManualNotes.wiki#Menú Acerca de (visible para todos los usuarios)]]
 + [[Acerca del IPT|IPT2ManualNotes.wiki#Acerca del IPT]]
-  + [[Referencia|IPT2ManualNotes.wiki#Referencia]]
+  + [[Referencias|IPT2ManualNotes.wiki#Referencias]]
   + [[Derechos de Autor|IPT2ManualNotes.wiki#Derechos de Autor]]
   + [[Licencia|IPT2ManualNotes.wiki#Licencia]]
 + [[Recursos|IPT2ManualNotes.wiki#Recursos]]
@@ -101,11 +101,11 @@
   + [[Registro GBIF|IPT2ManualNotes.wiki#Registro GBIF]]
   + [[Sitio del Código IPT|IPT2ManualNotes.wiki#Sitio del Código IPT]]
   + [[Documentación para Desarrolladores del IPT|IPT2ManualNotes.wiki#Documentación para Desarrolladores del IPT]]
-  + [[Grupo de Expertos del IPT en el Sitio web de la Comunidad GBIF|IPT2ManualNotes.wiki#Grupo de Expertos del IPT en el Sitio web de la Comunidad GBIF]]***
-  + [[Seguimiento a Problemas del IPT|IPT2ManualNotes.wiki#Seguimiento a Problemas del IPT]]
-  + [[Lista de Correos del IPT|IPT2ManualNotes.wiki#Lista de Correos del IPT]]
-  + [[Preparación del Servidor del IPT|IPT2ManualNotes.wiki#Preparación del Servidor del IPT]]
-  + [[Bases de Datos Soportadas por el IPT|IPT2ManualNotes.wiki#Bases de Datos Soportadas por el IPT]]
+  + [[Grupo de expertos del IPT en el sitio web de la Comunidad GBIF|IPT2ManualNotes.wiki#Grupo de expertos del IPT en el sitio web de la Comunidad GBIF]]***
+  + [[Seguimiento a problemas del IPT|IPT2ManualNotes.wiki#Seguimiento a problemas del IPT]]
+  + [[Lista de correos del IPT|IPT2ManualNotes.wiki#Lista de correos del IPT]]
+  + [[Preparación del servidor del IPT|IPT2ManualNotes.wiki#Preparación del servidor del IPT]]
+  + [[Bases de Datos soportadas por el IPT|IPT2ManualNotes.wiki#Bases de Datos soportadas por el IPT]]
   + [[Instalación de Prueba del IPT|IPT2ManualNotes.wiki#Instalación de Prueba del IPT]]
 + [[Referencias|IPT2ManualNotes.wiki#Referencias]]
 + [[Glosario|IPT2ManualNotes.wiki#Glosario]]
