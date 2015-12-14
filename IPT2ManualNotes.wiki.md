@@ -160,8 +160,7 @@ El espacio requerido por la aplicación del IPT es menor a 20 MB. El contenido d
 ### [[Java|IPT2ManualNotes.wiki#java]]
 El servidor que aloja el IPT debe tener una versión de Java 6 o más reciente, instalada y en funcionamiento antes de la instalación del IPT.
 ### [[Contenedor de servlet|IPT2ManualNotes.wiki#Contenedor-de-servlet]]
-La aplicación IPT viene empaquetada con Jetty y por lo tanto no requiere un contenedor de servlets adicional. No obstante, el IPT puede ser desplegado en otro contenedor de servlets (por ejemplo Tomcat) que ya esté en uso. Información acerca de cómo utilizar diferentes contenedores de servlets con el IPT, se puede encontrar en http://code.google.com/p/gbif-providertoolkit/wiki/IPTServerPreparation.
-
+La aplicación IPT viene empaquetada con Jetty y por lo tanto no requiere un contenedor de servlets adicional. No obstante, el IPT puede ser desplegado en otro contenedor de servlets (por ejemplo Tomcat) que ya esté en uso. Información acerca de cómo utilizar diferentes contenedores de servlets con el IPT, se puede encontrar [aqui]( http://code.google.com/p/gbif-providertoolkit/wiki/IPTServerPreparation.).
 
 ## [[Instalación del IPT|IPT2ManualNotes.wiki#Instalación-del-IPT]]
 ### [[Preparar el Servidor|IPT2ManualNotes.wiki#Preparar-el-Servidor]]
