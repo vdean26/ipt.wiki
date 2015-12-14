@@ -187,7 +187,7 @@ Nota 3: haga clic en el nombre del idioma que está en la esquina superior derec
 ### Configuración del IPT II
 Si el paso inicial de asignación de directorio de datos se realizó correctamente, el IPT presentará una segunda página de instalación (véase imagen de la pantalla a continuación) en la que deberá ser ingresada la información del administrador predeterminado en el IPT, junto con la información acerca del modo en el que debe ser ejecutado y cómo acceder al IPT a través de Internet. A continuación están las explicaciones de los elementos encontrados en la segunda página de instalación:
   * Administrador predeterminado - El Administrador predeterminado tendrá un nombre de usuario definido y la autoridad para realizar cambios en todos los aspectos de la instalación del IPT. Puede crear cuentas de usuario adicionales, incluyendo otros administradores que tengan la misma autoridad para hacer cambios. Aunque los administradores pueden ser añadidos y eliminados, el IPT siempre debe tener al menos un responsable asignado.
-    * **Correo electrónico** - la dirección de correo electrónico completa y activa del administrador predeterminado en la instalación del IPT.
+    * **Correo electrónico** - La dirección de correo electrónico completa y activa del administrador predeterminado en la instalación del IPT.
     * **Nombre** - El nombre del administrador predeterminado.
     * **Apellido** - El apellido del administrador predeterminado.
     * **Contraseña ** - Una contraseña para el administrador predeterminado.  
@@ -333,47 +333,45 @@ La sección "Pie de Página" del IPT aparece en la parte inferior de la mayoría
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/IPTFooter.png' />
 
-* **Versión** - a la izquierda de "Pie de Página" en la parte inferior de la página se encuentra la versión del IPT que se está ejecutando en el momento. La información de la versión se puede utilizar para determinar qué características están incluidas en el IPT y los errores existentes. Esta es la información de la versión que se solicita al momento de generar los informes de error.
-* **Acerca del proyecto IPT** - este enlace lleva al sitio en Google Code (http://code.google.com/p/gbif-providertoolkit/), donde puede obtener información adicional sobre el IPT, incluyendo la última versión de este manual, temas pendientes, código fuente, y documentación relacionada.
-* **Manual de Usuario ** - este enlace abrirá la versión más reciente publicada en línea del Manual de Usuario del IPT.
-* [**Reportar un error**](https://github.com/gbif/ipt/issues/new) -  este enlace abrirá la lista de los temas pendientes para el IPT (http://code.google.com/p/gbif-providertoolkit/issues/list/). Si cree que ha encontrado un error, revise la lista de problemas conocidos para verificar si este error ya ha sido reportado. Si es así, es posible añadir nueva información a manera de comentario al reporte de error existente, lo cual podría ayudar a los ingenieros a diagnosticar y corregir el problema. Si en la lista no hay ningún error similar al que encontró en el IPT, puede crear un nuevo informe de errores, haga clic en el enlace "Nuevos Errores". Al reportar un nuevo error, se recomienda incluir la versión del IPT que está utilizando (ver la explicación de "Versión").---------
-* [**Solicitar nueva característica**](https://github.com/gbif/ipt/issues/new) - este enlace (http://code.google.com/p/gbif-providertoolkit/issues/entry?template=Feature%20request) abre un formulario específico de la sección "Seguimiento de errores" del IPT que puede ser diligenciado para solicitar una opción con la que el IPT no cuente actualmente.
+* **Versión** - A la izquierda de "Pie de Página" en la parte inferior de la página se encuentra la versión del IPT que se está ejecutando en el momento. La información de la versión se puede utilizar para determinar qué características están incluidas en el IPT y los errores existentes. Esta es la información de la versión que se solicita al momento de generar los informes de error.
+* **Acerca del proyecto IPT** - Este enlace lleva al sitio en Google Code (http://code.google.com/p/gbif-providertoolkit/), donde puede obtener información adicional sobre el IPT, incluyendo la última versión de este manual, temas pendientes, código fuente, y documentación relacionada.
+* **Manual de Usuario ** - Este enlace abrirá la versión más reciente publicada en línea del Manual de Usuario del IPT.
+* [**Reportar un error**](https://github.com/gbif/ipt/issues/new) -  Este enlace abrirá la lista de los temas pendientes para el IPT (http://code.google.com/p/gbif-providertoolkit/issues/list/). Si cree que ha encontrado un error, revise la lista de problemas conocidos para verificar si este error ya ha sido reportado. Si es así, es posible añadir nueva información a manera de comentario al reporte de error existente, lo cual podría ayudar a los ingenieros a diagnosticar y corregir el problema. Si en la lista no hay ningún error similar al que encontró en el IPT, puede crear un nuevo informe de errores, haga clic en el enlace "Nuevos Errores". Al reportar un nuevo error, se recomienda incluir la versión del IPT que está utilizando (ver la explicación de "Versión").---------
+* [**Solicitar nueva característica**](https://github.com/gbif/ipt/issues/new) - Este enlace (http://code.google.com/p/gbif-providertoolkit/issues/entry?template=Feature%20request) abre un formulario específico de la sección "Seguimiento de errores" del IPT que puede ser diligenciado para solicitar una opción con la que el IPT no cuente actualmente.
 * **Derechos de Autor ** - GBIF posee los derechos de autor del software del IPT. Un enlace a la página principal de GBIF está disponible. Los detalles de los derechos de autor y las licencias se podrán ver en la sección "Acerca del IPT" de este manual de usuario.
-
 
 ## Menú Inicio (visible para todos los usuarios)
 
 Esta página permite a los usuarios ver una lista de los recursos públicos, si los hay, y ver los metadatos detallados de cualquier recurso en la lista.
-
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v205/IPTHome.png' />
 
 ### Tabla de Recursos Públicos
 Si hay recursos públicos, estos serán relacionados en una tabla que tiene las siguientes columnas:
 
-* **Logo** - el logo del recurso (se puede configurar en la página "Metadatos Adicionales" de los metadatos del recurso).
+* **Logo** - El logo del recurso (se puede configurar en la página "Metadatos Adicionales" de los metadatos del recurso).
 
-* **Nombre** - el título del recurso tal como figura en el Título de la entrada de los metadatos del recurso. El nombre aparece como un enlace, que abrirá una "Página Visualización de Metadatos" (ver más adelante) para el recurso seleccionado.
-* **Organización** - ta organización bajo la cual el recurso ha sido registrado. Si el recurso no está registrado, el valor en la columna de Organización será "No registrado". Revise la información en el encabezado “Organizaciones”, en la sección de "Menú Administración" para obtener más información acerca del registro de las organizaciones y del registro de un recurso en una organización.
-* **Tipo** - el tipo de recurso como figura en la lista desplegable de Tipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#Metadatos Básicos]] de los metadatos del recurso.
-* **Subtype** - el subtipo del recurso como figura en la lista desplegable de Subtipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#Metadatos Básicos]] de los metadatos del recurso.
-* **Registros** - el número de filas de datos de la ultima publicación del Archivo Darwin Core para el recurso.
-**Última modificación** - ya sea la fecha en la que fue creado el recurso o la fecha en la que los datos o los metadatos fueron modificados, aquella que sea más reciente.
-* **Última publicación**- la fecha en la que el recurso fue publicado por última vez.
-* **Próxima publicación** - tla fecha en la que el recurso será publicado próximamente.
+* **Nombre** - El título del recurso tal como figura en el Título de la entrada de los metadatos del recurso. El nombre aparece como un enlace, que abrirá una "Página Visualización de Metadatos" (ver más adelante) para el recurso seleccionado.
+* **Organización** - La organización bajo la cual el recurso ha sido registrado. Si el recurso no está registrado, el valor en la columna de Organización será "No registrado". Revise la información en el encabezado “Organizaciones”, en la sección de "Menú Administración" para obtener más información acerca del registro de las organizaciones y del registro de un recurso en una organización.
+* **Tipo** - El tipo de recurso como figura en la lista desplegable de Tipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#Metadatos Básicos]] de los metadatos del recurso.
+* **Subtype** - El subtipo del recurso como figura en la lista desplegable de Subtipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#Metadatos Básicos]] de los metadatos del recurso.
+* **Registros** - El número de filas de datos de la última publicación del Archivo Darwin Core para el recurso.
+**Última modificación** - Ya sea la fecha en la que fue creado el recurso o la fecha en la que los datos o los metadatos fueron modificados, aquella que sea más reciente.
+* **Última publicación**- La fecha en la que el recurso fue publicado por última vez.
+* **Próxima publicación** - La fecha en la que el recurso será publicado próximamente.
 
 ### RSS Feed
 El IPT apoya la agremiación a través de RSS para aquellos que desean monitorear los cambios en la configuración de los recursos. La fuente RSS está disponible haciendo clic en el enlace que aparece debajo de la lista de recursos públicos alojados. Puede ser leída en cualquier cliente estándar de RSS.
 
 ### Inventario de recursos registrados
-El IPT provee un inventario JSON de todos los recursos registardos. Esta característica no se muestra en la interfaz de usuario. Para verla, simplremente adjunte /inventory/dataset a la URL básica del IPT e.g. <a href='http://ipt.gbif.org/inventory/dataset'>http://ipt.gbif.org/inventory/dataset</a>. GBIF utiliza este inventario para el monitoreo de la correcta indexación de los recursos a través de la comparación entre las cuentas de los objetivos y los registros indexados.-----------***
+El IPT provee un inventario JSON de todos los recursos registrados. Esta característica no se muestra en la interfaz de usuario. Para verla, simplemente adjunte /inventory/dataset a la URL básica del IPT e.g. <a href='http://ipt.gbif.org/inventory/dataset'>http://ipt.gbif.org/inventory/dataset</a>. GBIF utiliza este inventario para el monitoreo de la correcta indexación de los recursos a través de la comparación entre las cuentas de los objetivos y los registros indexados.*********
 
 ### Página principal del Recurso
-La Página principal del Recurso está dirigida a los usuarios externos de un recurso. En esta, se muestra una lisata de todos los metadatos de la versión seleccionada del recurso, provee los enlaces de descarga de los datos/metadatos de las versiones y exhibe el historial de versiones del recurso. 
+La Página principal del Recurso está dirigida a los usuarios externos de un recurso. En esta, se muestra una lista de todos los metadatos de la versión seleccionada del recurso, provee los enlaces de descarga de los datos/metadatos de las versiones y exhibe el historial de versiones del recurso. 
 
-Para ver la páina principal de un recurso, el usuario puede hacer clic en el enlace del nombre en la lista de recursos de la página de inicio. Otra forma de acceder a la página principal de un recurso es utilizando el DOI: cuando un número DOI es asignado a un recurso a través del IPT, éste siempre remite al usuario a la página principal del recurso que representa.***
+Para ver la página principal de un recurso, el usuario puede hacer clic en el enlace del nombre en la lista de recursos de la página de inicio. Otra forma de acceder a la página principal de un recurso es utilizando el DOI: cuando un número DOI es asignado a un recurso a través del IPT, éste siempre remite al usuario a la página principal del recurso que representa.**********
 
-Por favor recuerde que sólo usuarios con el rol de Administrador u otros tipos de roles administrativos (con y sin derecho de registro) pueden editar los metadatos de un recurso. Para conocerm más, refierase a la información en la sección "Editar un recurso existente" en el "Menú Gestión de Recuersos".
+Por favor recuerde que sólo usuarios con el rol de Administrador u otros tipos de roles administrativos (con y sin derecho de registro) pueden editar los metadatos de un recurso. Para conocer más, refiérase a la información en la sección "Editar un recurso existente" en el "Menú Gestión de Recursos".
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/IPTHomeMetadataOverview.png' />
 
@@ -386,13 +384,13 @@ La tabla del historial de versiones muestra todas las versiones de un recurso qu
 
 A continuación se esncuentran las explicaciones de las columnas de la tabla de versiones:
 
-* **Versión** - el número de la versión publicada, el cual usa el formato major_version.minor_version.***La version del recurso que se está viendo actualmente se indica con una flecha. Para abrir la página de inicio de una versión específica, haga clic en el número de la versión. 
-**Note**: Un cambio considerable en comparación con la última versión publicada indica que ha ocurrido un cambio científicamente significativo.****
-* **Publicado en** - la fecha de publicación de la versión.
-* **Registros** - el número de registros que contiene la versión publicada.
-* **Resumen de cambios** - resumen de los cambios realizados desde la última versión publicada.
-* **Handle del DOI** - el handle DOI asignado a la versión publicadaa **Nota**: Si el DOI obtenido es diferente al DOI de la última versión publicada, indica que se han realizado cambios científicamente significativos al recurso. 
-* **Última modificación por** - usuario del IPT que modificó por última vez la versión publicada.
+* **Versión** - El número de la versión publicada, el cual usa el formato major_version.minor_version.***La version del recurso que se está viendo actualmente se indica con una flecha. Para abrir la página de inicio de una versión específica, haga clic en el número de la versión. 
+**Note**: un cambio considerable en comparación con la última versión publicada indica que ha ocurrido un cambio científicamente significativo.****
+* **Publicado en** - La fecha de publicación de la versión.
+* **Registros** - El número de registros que contiene la versión publicada.
+* **Resumen de cambios** - Resumen de los cambios realizados desde la última versión publicada.
+* **Handle del DOI** - El handle DOI asignado a la versión publicada **Nota**: si el DOI obtenido es diferente al DOI de la última versión publicada, indica que se han realizado cambios científicamente significativos al recurso. 
+* **Última modificación por** - Usuario del IPT que modificó por última vez la versión publicada.
 
 ## Menú Gestión de Recursos (visible para usuarios con el rol Administrador)
 Esta página permite, a usuarios que cumplan el rol que corresponde (administradores), realizar cambios en los recursos existentes o crear nuevos recursos.
@@ -402,9 +400,9 @@ Esta página permite, a usuarios que cumplan el rol que corresponde (administrad
 ### Tabla Gestión de Recursos
 Cuando la página "Gestión de Recursos" se abre por primera vez, muestra una tabla de los recursos existentes que el usuario actual tiene permiso para modificar, incluidos los creados por este usuario y aquellos que este usuario pueda administrar por invitación de otros usuarios. Consulte la información en la sección Tabla de Recursos Públicos para obtener una explicación detallada acerca de las columnas Nombre, Organización, Tipo, Subtipo, Registros, Última modificación, Última publicación y Próxima publicación. Además, la "Tabla Gestión de Recursos" incluye las siguientes columnas de información básica sobre los recursos:
 
-* **Visibilidad** - una categoría que establece quién tiene acceso a la visualización del recurso. Si el recurso es "Público", todos los usuarios podrán verlo en la "Tabla de Recursos Públicos" en la página de Inicio. Si el recurso es "Privado", será visible en la "Tabla Gestión de Recursos" sólo para el usuario que lo creó, para quienes han sido invitados a administrarlo, y para los usuarios que tienen el rol Administrador. Detalles acerca de cómo invitar a otros a administrar un recurso se encuentran en la sección "Administradores de Recursos" bajo el encabezado "Vista General del Recurso" en la sección "Gestión de Recursos".
+* **Visibilidad** - Una categoría que establece quién tiene acceso a la visualización del recurso. Si el recurso es "Público", todos los usuarios podrán verlo en la "Tabla de Recursos Públicos" en la página de Inicio. Si el recurso es "Privado", será visible en la "Tabla Gestión de Recursos" sólo para el usuario que lo creó, para quienes han sido invitados a administrarlo, y para los usuarios que tienen el rol Administrador. Detalles acerca de cómo invitar a otros a administrar un recurso se encuentran en la sección "Administradores de Recursos" bajo el encabezado "Vista General del Recurso" en la sección "Gestión de Recursos".
 
-* **Autor** - el usuario del IPT que creó el recurso.
+* **Autor** - El usuario del IPT que creó el recurso.
 
 ### Creación de un Nuevo Recurso
 Debajo de la "Tabla Gestión de Recursos" hay un formulario que puede ser utilizado para crear un nuevo recurso. Antes que nada, se deberá proporcionar un "nombre corto" único para el recurso. Este nombre corto se utilizará para identificar de manera única, el recurso en la instancia del IPT, y será utilizado en la URL para acceder al recurso a través de Internet. El nombre corto deberá contener al menos tres caracteres, estos podrán ser caracteres alfanuméricos, pero no deberá incluir espacios en blanco o puntuación, excepto guiones o guiones bajos (por ejemplo, "primerrecurso" o "primer_recurso", pero no "primer recurso" o “primerrecurso!"). Segundo, un tipo de recurso (opcional) puede ser indicado. Tenga en cuenta que cuando un recurso DWCA es cargado, (véase a continuación) el tipo será determinado automáticamente y se sobrescribe sobre el tipo seleccionado previamente. Tercero, un recurso que ya esté en formato DWCA (.zip) puede ser cargado. Las siguientes secciones describen los 3 tipos diferentes de recursos archivados, de los cuales puede ser derivado un nuevo recurso:[[Archivo Darwin Core|IPT2ManualNotes.wiki#Cargar un Archivo Darwin Core]], [[zipped (.zip) Una carpeta comprimida con un recurso IPT configurado|IPT2ManualNotes.wiki#Cargar una carpeta comprimida con un recurso IPT configurado]], [[Un archivo de metadatos|IPT2ManualNotes.wiki#Cargar un archivo de metadatos]].
@@ -461,20 +459,20 @@ Haga clic en el botón "Limpiar" para eliminar el archivo seleccionado y volver 
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v23/IPTManageResourceSourceDataFormat.png' />
 
-* **Nombre de la Fuente** - el nombre del archivo seleccionado, sin la extensión de archivo.
-**Se puede leer ** - este ícono indica si los datos están disponibles utilizando la información de formato del archivo provisto en esta página.
-* **Columnas** - tel número de columnas en el conjunto de datos como se ha configurado usando los parámetros en esta página.
-* **Archivo** - la ruta completa a la ubicación del archivo que desea utilizar como fuente de datos.
-* **Tamaño** - el tamaño del archivo.
-* **Filas** - tel número de filas que se encuentran en el archivo de datos. (Nota: este número ayuda a comprobar si todos los registros fueron identificados.)
-* **Modificado** - el sello de la fecha que indica el momento en el que el archivo se guardó por última vez.
-* **Reporte de la Fuente ** - teste enlace descarga el archivo que contiene el registro generado, al procesar el archivo utilizando la información contenida en esta página. Cualquier problema que surja durante el procesamiento del archivo, tal como datos faltantes y formateo inesperado, estarán en este archivo de registro.
-* **Analizar** - haga clic en este botón para generar un resumen de los datos basado en la configuración de la conexión de la base de datos, en esta página. El análisis indicará si la base de datos tiene posibilidad de lectura, y si es así, el número de columnas que hay en los resultados de la sentencia SQL.
-* **Vista previa** <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/preview.png' /> - haga clic en este botón para ver una interpretación de los datos, basada en la configuración de conexión de la base de datos, de esta página.**********
+* **Nombre de la Fuente** - El nombre del archivo seleccionado, sin la extensión de archivo.
+**Se puede leer ** - Este ícono indica si los datos están disponibles utilizando la información de formato del archivo provisto en esta página.
+* **Columnas** - El número de columnas en el conjunto de datos como se ha configurado usando los parámetros en esta página.
+* **Archivo** - La ruta completa a la ubicación del archivo que desea utilizar como fuente de datos.
+* **Tamaño** - El tamaño del archivo.
+* **Filas** - El número de filas que se encuentran en el archivo de datos. (Nota: este número ayuda a comprobar si todos los registros fueron identificados.)
+* **Modificado** - El sello de la fecha que indica el momento en el que el archivo se guardó por última vez.
+* **Reporte de la Fuente ** - Este enlace descarga el archivo que contiene el registro generado, al procesar el archivo utilizando la información contenida en esta página. Cualquier problema que surja durante el procesamiento del archivo, tal como datos faltantes y formateo inesperado, estarán en este archivo de registro.
+* **Analizar** - Haga clic en este botón para generar un resumen de los datos basado en la configuración de la conexión de la base de datos, en esta página. El análisis indicará si la base de datos tiene posibilidad de lectura, y si es así, el número de columnas que hay en los resultados de la sentencia SQL.
+* **Vista previa** <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/preview.png' /> - Haga clic en este botón para ver una interpretación de los datos, basada en la configuración de conexión de la base de datos, de esta página.**********
 * **Número de Filas de Encabezado** - 0 si el archivo no contiene una fila con los nombres de columna, 1 si el archivo contiene una fila de encabezado.
-* **Delimitador de Campo** - tel o los caracteres que indican una ruptura entre columnas de datos.
-* **Codificación de caracteres** - el sistema que determina definiciones en términos de byte, de los caracteres en los datos (por ejemplo, la norma ISO 8859-5 se refiere al alfabeto cirílico).
-* **Citas de Campos ** - sólo un carácter (o ninguno) utilizado para delimitar el contenido de una columna en los datos (por ejemplo, 'o"). Please note this will not properly enclose columns whose content includes newline characters (\n) or carriage returns (\r).---------
+* **Delimitador de Campo** - El o los caracteres que indican una ruptura entre columnas de datos.
+* **Codificación de caracteres** - El sistema que determina definiciones en términos de byte, de los caracteres en los datos (por ejemplo, la norma ISO 8859-5 se refiere al alfabeto cirílico).
+* **Citas de Campos ** - Sólo un carácter (o ninguno) utilizado para delimitar el contenido de una columna en los datos (por ejemplo, 'o"). Please note this will not properly enclose columns whose content includes newline characters (\n) or carriage returns (\r).---------
 * **Multi-value Delimiter** - a single character that delimits the values in a multi-value field (e.g., | or ;). --------
 * **Formato de Fechas ** - un código que describe el formato de los elementos que tienen un tipo de datos de fecha (por ejemplo, AAAA-MM-DD para año de cuatro dígitos, mes de dos dígitos, y día de dos dígitos, separados por guiones).
 * **Selected Worksheet** - (Excel files only) this drop down lists the names of all worksheets in the Excel file/workbook. Only 1 worksheet can be used as the data source, defaulting to the first worksheet.-----------
