@@ -333,9 +333,9 @@ La sección "Pie de Página" del IPT aparece en la parte inferior de la mayoría
 
 * **Versión** - A la izquierda de "Pie de Página" en la parte inferior de la página se encuentra la versión del IPT que se está ejecutando en el momento. La información de la versión se puede utilizar para determinar qué características están incluidas en el IPT y los errores existentes. Esta es la información de la versión que se solicita al momento de generar los informes de error.
 * **Acerca del proyecto IPT** - Este enlace lleva al sitio en Google Code (http://code.google.com/p/gbif-providertoolkit/), donde puede obtener información adicional sobre el IPT, incluyendo la última versión de este manual, temas pendientes, código fuente, y documentación relacionada.
-* **Manual de Usuario ** - Este enlace abrirá la versión más reciente publicada en línea del Manual de Usuario del IPT.
-* [**Reportar un error**](https://github.com/gbif/ipt/issues/new) -  Este enlace abrirá la lista de los temas pendientes para el IPT (http://code.google.com/p/gbif-providertoolkit/issues/list/). Si cree que ha encontrado un error, revise la lista de problemas conocidos para verificar si este error ya ha sido reportado. Si es así, es posible añadir nueva información a manera de comentario al reporte de error existente, lo cual podría ayudar a los ingenieros a diagnosticar y corregir el problema. Si en la lista no hay ningún error similar al que encontró en el IPT, puede crear un nuevo informe de errores, haga clic en el enlace "Nuevos Errores". Al reportar un nuevo error, se recomienda incluir la versión del IPT que está utilizando (ver la explicación de "Versión").**************
-* [**Solicitar nueva característica**](https://github.com/gbif/ipt/issues/new) - Este enlace (http://code.google.com/p/gbif-providertoolkit/issues/entry?template=Feature%20request) abre un formulario específico de la sección "Seguimiento de errores" del IPT que puede ser diligenciado para solicitar una opción con la que el IPT no cuente actualmente.
+* **Manual de Usuario** - Este enlace abrirá la versión más reciente publicada en línea del Manual de Usuario del IPT.
+* [**Reportar un error**](https://github.com/gbif/ipt/issues/new) -  Este enlace abrirá la [lista de los temas pendientes para el IPT](http://code.google.com/p/gbif-providertoolkit/issues/list/). Si cree que ha encontrado un error, revise la lista de problemas conocidos para verificar si este error ya ha sido reportado. Si es así, es posible añadir nueva información a manera de comentario al reporte de error existente, lo cual podría ayudar a los ingenieros a diagnosticar y corregir el problema. Si en la lista no hay ningún error similar al que encontró en el IPT, puede crear un nuevo informe de errores, haga clic en el enlace "Nuevos Errores". Al reportar un nuevo error, se recomienda incluir la versión del IPT que está utilizando (ver la explicación de "Versión").**************
+* [**Solicitar nueva característica**](https://github.com/gbif/ipt/issues/new) - Este enlace abre un formulario específico de la sección [Seguimiento de errores(en inglés)](http://code.google.com/p/gbif-providertoolkit/issues/entry?template=Feature%20request) del IPT que puede ser diligenciado para solicitar una opción con la que el IPT no cuente actualmente.
 * **Derechos de Autor ** - GBIF posee los derechos de autor del software del IPT. Un enlace a la página principal de GBIF está disponible. Los detalles de los derechos de autor y las licencias se podrán ver en la sección "Acerca del IPT" de este manual de usuario.
 
 
@@ -375,7 +375,7 @@ Por favor recuerde que sólo usuarios con el rol de Administrador u otros tipos 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/IPTHomeMetadataOverview.png' />
 
 #### Página de historial de versiones
-Para ver una versión anterior de los metadatos de un recurso, solamente debe añadir al final de la URL el parámetro '&v=n', donde v representa la 'versión' y n es reemplazado por el número de la versión, e.g., "http://ipt.gbif.org/resource.do?r=occ&v=5". De esta forma, pueden ser recuperadas versiones específicas de los archivos EML, RTF y DWCA de un recurso. Tenga en cuenta que el Modo Archivo del IPT debe estar activado para que las versiones anteriores del DWCA sean guardadas (véase la sección [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#Configuración de las opciones del IPT]].
+Para ver una versión anterior de los metadatos de un recurso, solamente debe añadir al final de la URL el parámetro '&v=n', donde v representa la 'versión' y n es reemplazado por el número de la versión, e.g., "http://ipt.gbif.org/resource.do?r=occ&v=5". De esta forma, pueden ser recuperadas versiones específicas de los archivos EML, RTF y DWCA de un recurso. Tenga en cuenta que el Modo Archivo del IPT debe estar activado para que las versiones anteriores del DWCA sean guardadas (véase la sección [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#Configuración de las opciones del IPT]]).
 
 La tabla del historial de versiones muestra todas las versiones de un recurso que han sido publicadas, permitiendole a los usuarios hacer el seguimiento de los cambios en el recurso a lo largo del tiempo y descargar las versiones previas de datos/metadatos. Solo las versones con acceso al publico pueden ser vistas por usuarios externos, mientras que los administradores del recurso podran ver todas las versiones. A continuación encontrará mas información acerca de las columnas de la tabla. 
 
@@ -383,13 +383,11 @@ La tabla del historial de versiones muestra todas las versiones de un recurso qu
 
 A continuación se esncuentran las explicaciones de las columnas de la tabla de versiones:
 
-* **Versión** - El número de la versión publicada, el cual usa el formato major_version.minor_version.***La version del recurso que se está viendo actualmente se indica con una flecha. Para abrir la página de inicio de una versión específica, haga clic en el número de la versión. 
-**Nota**: un cambio considerable en comparación con la última versión publicada indica que ha ocurrido un cambio científicamente significativo.****
+* **Versión** - El número de la versión publicada, el cual usa el formato major_version.minor_version. La versión del recurso que se está viendo actualmente se indica con una flecha. Para abrir la página de inicio de una versión específica, haga clic en el número de la versión. **Nota**: un cambio considerable en comparación con la última versión publicada indica que ha ocurrido un cambio científicamente significativo.****
 * **Publicado en** - La fecha de publicación de la versión.
 * **Registros** - El número de registros que contiene la versión publicada.
 * **Resumen de cambios** - Resumen de los cambios realizados desde la última versión publicada.
-* **Handle del DOI** - El handle DOI asignado a la versión publicada 
-**Nota**: Si el DOI obtenido es diferente al DOI de la última versión publicada, indica que se han realizado cambios científicamente significativos al recurso. 
+* **Handle del DOI** - El handle DOI asignado a la versión publicada **Nota**: si el DOI obtenido es diferente al DOI de la última versión publicada, indica que se han realizado cambios científicamente significativos al recurso. 
 * **Última modificación por** - Usuario del IPT que modificó por última vez la versión publicada.
 
 ## Menú Gestión de Recursos (visible para usuarios con el rol Administrador)
