@@ -294,7 +294,7 @@ Ejemplo de tabla ordenable en orden descendente según la columna etiquetada "Ti
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/Control-TableSortedDescending.png' />
 
 #### Carga de archivos
-La carga de archivos al IPT se puede hacer por medio de dos acciones: Cuando se[[crea un nuevo recurso|IPT2ManualNotes.wiki#Creación de un Nuevo Recurso]], o cuando se [[agregan nuevos archivos de conjuntos de datos|IPT2ManualNotes.wiki#Conjunto de datos desde un Archivo]].
+La carga de archivos al IPT se puede hacer por medio de dos acciones: [[creando un nuevo recurso|IPT2ManualNotes.wiki#Creación de un Nuevo Recurso]], o cuando se [[agregan nuevos archivos de conjuntos de datos|IPT2ManualNotes.wiki#Conjunto de datos desde un Archivo]].
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/Control-UploadCreateResource.png' />
 
@@ -302,7 +302,7 @@ La carga de archivos al IPT se puede hacer por medio de dos acciones: Cuando se[
 
 El IPT tiene un limite de 100MB para la carga de archivos. Sin embargo no se tienen lìmites de tamaño para los Archivos Darwin Core que se deseen exportar o publicar a través del IPT. Para la carga en el IPT de conjuntos de datos de un tamaño mayor a los 100MB, se recomiendan las siguientes alternativas:
 * Complrimir el archivo (con zip o gzip)
-* Cargar los datos a uno de las [[bases de datos soportadas por el IPT|IPT2DatabaseConnection.wiki]]***************
+* Cargar los datos a una de las [[bases de datos soportadas por el IPT (página en iglés)|IPT2DatabaseConnection.wiki]]
 * Dividir el archivo en varias partes
 
 ### Controles que aparecen en todas las páginas
