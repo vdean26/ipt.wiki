@@ -472,8 +472,8 @@ Haga clic en el botón "Limpiar" para eliminar el archivo seleccionado y volver 
 * **Número de Filas de Encabezado** - 0 si el archivo no contiene una fila con los nombres de columna, 1 si el archivo contiene una fila de encabezado.
 * **Delimitador de Campo** - El o los caracteres que indican una ruptura entre columnas de datos.
 * **Codificación de caracteres** - El sistema que determina definiciones en términos de byte, de los caracteres en los datos (por ejemplo, la norma ISO 8859-5 se refiere al alfabeto cirílico).
-* **Citas de Campos ** - Sólo un carácter (o ninguno) utilizado para delimitar el contenido de una columna en los datos (por ejemplo, 'o"). Please note this will not properly enclose columns whose content includes newline characters (\n) or carriage returns (\r).---------
-* **Multi-value Delimiter** - a single character that delimits the values in a multi-value field (e.g., | or ;). --------
+* **Citas de Campos ** - Sólo un carácter (o ninguno) utilizado para delimitar el contenido de una columna en los datos (por ejemplo, 'o"). Por favor note que esto no abarcará con precisión las columnas con contenidos que incluyan newline characters (\n) or carriage returns (\r).*****************
+* **Delimitador Multivalor** - Sólo un carácter utilizado para delimitar el contenido de un campo multivalor (e.g.,| o ;--****************
 * **Formato de Fechas ** - un código que describe el formato de los elementos que tienen un tipo de datos de fecha (por ejemplo, AAAA-MM-DD para año de cuatro dígitos, mes de dos dígitos, y día de dos dígitos, separados por guiones).
 * **Selected Worksheet** - (Excel files only) this drop down lists the names of all worksheets in the Excel file/workbook. Only 1 worksheet can be used as the data source, defaulting to the first worksheet.-----------
 
