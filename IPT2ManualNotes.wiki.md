@@ -404,7 +404,7 @@ De igual forma, siempre se puede crear un recurso completamente nuevo sin tener 
 
 Para hacerlo, hay que comenzar ingresando un nombre corto para el nuevo recurso, como se describió anteriormente, y luego hacer clic en el botón "Crear". Se abrirá inmediatamente la página de Vista General del Recurso. Proceda a completar las diferentes secciones de la página gestión del recurso teniendo en cuenta las descripciones bajo el encabezado ""Vista General del Recurso" de la sección "Menú Gestión de Recursos".
 
-#### Cargar un Archivo Darwin Core
+#### [[Cargar un Archivo Darwin Core|IPT2ManualNotes.wiki#cargar-un-archivo-darwin-core]]
 El IPT puede importar y exportar archivos válidos del tipo Darwin Core de hasta 100MB. Puede encontrar más información sobre archivos Darwin Core en el sitio web de Darwin Core (http://rs.tdwg.org/dwc/terms/guides/text/), junto con información sobre su uso en el IPT, del sitio de la wiki del IPT de GBIF en Google Code ((http://code.google.com/p/gbif-providertoolkit/wiki/DarwinCore). Para importar un archivo Darwin Core, haga clic en el botón "Examinar", a continuación busque y seleccione el archivo. Después de seleccionar el archivo, el nombre aparecerá junto al botón "Examinar". 
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/es/IPTManageResourceUploadDwcA.png' />
