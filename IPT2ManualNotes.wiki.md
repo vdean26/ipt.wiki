@@ -3,7 +3,7 @@
 **Versión del IPT: 2.3**
 
 # Tabla de contenidos
-+ [[Introducción|IPT2ManualNotes.wiki#introduccion]]
++ [[Introducción|IPT2ManualNotes.wiki#introducción]]
   + [[Acerca del IPT de GBIF|IPT2ManualNotes.wiki#acerca-del-IPT-de-gbif]]
   + [[¿Cómo usar este manual?|IPT2ManualNotes.wiki#cómo-usar-este-manual]]
 + [[Guía de Instalación|IPT2ManualNotes.wiki#guía-de-instalación]]
