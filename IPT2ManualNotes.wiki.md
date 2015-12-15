@@ -31,13 +31,13 @@
     + [[Controles que aparecen en todas las páginas|IPT2ManualNotes.wiki#controles-que-aparecen-en-todas-las-páginas]]
       + [[Encabezado|IPT2ManualNotes.wiki#encabezado]]
       + [[Pie de página|IPT2ManualNotes.wiki#pie-de-página]]
-  + [[Menú de Inicio (visible para todos los usuarios)|IPT2ManualNotes.wiki#menú-de-inicio-(visible-para-todos-los-usuarios)]]
+  + [[Menú de Inicio (visible para todos los usuarios)|IPT2ManualNotes.wiki#menú-de-inicio-visible-para-todos-los-usuarios]]
     + [[Tabla de recursos Públicos|IPT2ManualNotes.wiki#tabla-de-recursos-públicos]]
     + [[RSS feed|IPT2ManualNotes.wiki#rss-feed]]
     + [[Inventario de Recursos registrados|IPT2ManualNotes.wiki#inventario-de-recursos-registrados]]
     + [[Página principal del Recurso|IPT2ManualNotes.wiki#página-principal-del-recurso]]***
       + [[Página de historial de versiones|IPT2ManualNotes.wiki#página-de-historial-de-versiones]]
-  + [[Menú Gestión de Recursos (visible para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-gestión-de-recursos-(visible-para-usuarios-con-el-rol-administrador)]]
+  + [[Menú Gestión de Recursos (visible para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-gestión-de-recursos-visible-para-usuarios-con-el-rol-administrador]]
     + [[Tabla de Recursos que puede administrar|IPT2ManualNotes.wiki#tabla-de-recursos-que-puede-administrar]]***
     + [[Creación un Nuevo Recurso|IPT2ManualNotes.wiki#crear-un-nuevo-recurso]]
       + [[Cargar un Archivo Darwin Core|IPT2ManualNotes.wiki#cargar-un-archivo-darwin-core]]
@@ -71,7 +71,7 @@
       + [[Migración de un Recurso|IPT2ManualNotes.wiki#migración-de-un-recurso]]
       + [[Administradores de Recursos|IPT2ManualNotes.wiki#administradores-de-recursos]]***
       + [[Eliminar un Recurso|IPT2ManualNotes.wiki#eliminar-un-recurso]]
-  + [[Menú Administración (visible únicamente para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-administración-(visible-únicamente-para-usuarios-con-el-rol-administrador)]]
+  + [[Menú Administración (visible únicamente para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-administración-visible-únicamente-para-usuarios-con-el-rol-administrador]]
     + [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#configuración-de-las-opciones-del-ipt]]
     + [[Publicar todos los Recursos|IPT2ManualNotes.wiki#publicar-todos-los-recursos]]
     + [[Configurar Cuentas de Usuario|IPT2ManualNotes.wiki#configurar-cuentas-de-usuario]]
@@ -90,7 +90,7 @@
     + [[Eliminar una Extensión|IPT2ManualNotes.wiki#eliminar-una-extensión]]
     + [[Actualizar una Extensión|IPT2ManualNotes.wiki#actualizar-una-extensión]]
   + [[Ver actividad del Sistema del IPT|IPT2ManualNotes.wiki#ver-actividad-del-sistema-del-ipt]]
-  + [[Menú Acerca de (visible para todos los usuarios)|IPT2ManualNotes.wiki#menú-acerca-de (visible para todos los usuarios)]]
+  + [[Menú Acerca de (visible para todos los usuarios)|IPT2ManualNotes.wiki#menú-acerca-de visible para todos los usuarios]]
 + [[Acerca del IPT|IPT2ManualNotes.wiki#acerca-del-ipt]]
   + [[¿Cómo citar este manual?|IPT2ManualNotes.wiki#cómo-citar-este-manual]]
   + [[Derechos de Autor|IPT2ManualNotes.wiki#derechos-de-autor]]
