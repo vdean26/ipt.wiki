@@ -112,8 +112,7 @@
 
 ---
 
-# [[Introducción|IPT2ManualNotes.wiki#introducción]]
-
+# Introducción
 ## Acerca del IPT de GBIF
 
 El Integrated Publishing Toolkit (IPT) de GBIF es una aplicación web de código abierto, disponible de forma gratuita, que facilita compartir cuatro tipos de información sobre biodiversidad: 
@@ -134,7 +133,7 @@ Múltiples factores han servido como motivación para que GBIF lidere el desarro
   * La necesidad de ofrecer beneficios y servicios adicionales a los publicadores de datos para incentivar la publicación;
   * La carencia de herramientas apropiadas para la publicación de determinado tipo de datos sobre biodiversidad, tales como nombres, listas de chequeo y metadatos.
 
-## [[¿Cómo usar este manual?|IPT2ManualNotes.wiki#¿Cómo-usar-este-manual?]]
+## ¿Cómo usar este manual?
 Este manual consta de tres componentes principales: una introducción con información de contexto, una serie de tutoriales y una completa guía de referencia, incluyendo la sección "Guía de Instalación" y unas secciones que describen detalladamente los diferentes elementos de la herramienta.
 
 Se invita a todos los usuarios a revisar esta sección introductoria y a que posteriormente, dependiendo del papel que cumplan en la instalación del IPT, se dirijan a las secciones específicas. El IPT (y este manual) distingue tres tipos de usuarios:
@@ -145,33 +144,33 @@ Se invita a todos los usuarios a revisar esta sección introductoria y a que pos
 
 ---
 
-# [[Guía de Instalación|IPT2ManualNotes.wiki#Guía-de-Instalación]]
+# Guía de Instalación
 Esta "Guía de Instalación" está dirigida a aquellos interesados quienes por primera vez, instalarán y ejecutarán una instancia IPT. Si desea ver una instalación funcional del IPT, puede utilizar el ejemplo de prueba para el público de la última versión general en http://ipt.gbif.org/. De ser así, deberán consultar la [[Guía de referencia rápida|IPT2ManualNotes.wiki#guía-de-referencia-rápida]] para obtener detalles sobre cómo utilizar las pantallas que visualizarán. Los desarrolladores que deseen trabajar con la última revisión del código fuente deberán consultar la sección “Desarrolladores” del sitio de la wiki del IPT de GBIF en Google Code (http://code.google.com/p/gbif-providertoolkit/wiki/HowToContribute).
 
-## [[Requerimientos|IPT2ManualNotes.wiki#requerimientos]]
-### [[Conexión a Internet|IPT2ManualNotes.wiki#Conexión-a-Internet]]
+## Requerimientos
+### Conexión a Internet
 El IPT está diseñado bajo el supuesto que el servidor desde el cual se ejecuta, cuenta con una conexión constante a Internet. Aunque muchas de las funciones del IPT trabajan incluso cuando no hay conexión, algunos aspectos del IPT (registro en GBIF, instalación de una extensión, vocabularios controlados, y bases de datos externas para datos de origen), requieren comunicación con recursos externos de Internet. Desde la perspectiva de la administración del IPT, la velocidad de la conexión a Internet sólo afecta a este tipo de comunicaciones. El acceso a la aplicación web del IPT y sus servicios por fuera de una intranet local, también requiere conectividad constante, y una conexión lenta puede tener efectos adversos sobre estos aspectos, sobre todo cuando se transfieran conjuntos de datos de gran tamaño.
-### [[URL fija|IPT2ManualNotes.wiki#URL-fija]]
+### URL fija
 A pesar de que puede ser utilizado simplemente como una herramienta para generar archivos Darwin Core (ver http://rs.tdwg.org/dwc/terms/guides/text/), el IPT fue diseñado para ser una aplicación y un servicio web de descubrimiento y acceso. Para apoyar esta funcionalidad, el servidor en el que está instalado el IPT debe facilitar el acceso a las aplicaciones y servicios a través de una URL estable.
-### [[Memoria|IPT2ManualNotes.wiki#Memoria]]
+### Memoria
 El servidor que aloja la instalación del IPT debe tener como mínimo, 256 MB de memoria RAM disponibles para la aplicación.
-### [[Espacio en disco|IPT2ManualNotes.wiki#Espacio-en-disco]]
+### Espacio en disco
 El espacio requerido por la aplicación del IPT es menor a 20 MB. El contenido del directorio de datos del IPT después de la instalación, requiere menos de 1 MB de almacenamiento en disco, generados por el IPT. No obstante, el contenido del directorio de datos crecerá a medida que se creen recursos, y requerirá un espacio equivalente al tamaño de los archivos o tablas que contienen los conjuntos de datos importados. Una estimación razonable para el tamaño de un conjunto de datos relativamente nutrido, es de un kilobyte por registro. El uso normal del IPT anexa información a los archivos de registro, que crecerán con el tiempo, pero que generalmente requieren un mínimo espacio en disco.
-### [[Java|IPT2ManualNotes.wiki#java]]
+### Java
 El servidor que aloja el IPT debe tener una versión de Java 6 o más reciente, instalada y en funcionamiento antes de la instalación del IPT.
-### [[Contenedor de servlet|IPT2ManualNotes.wiki#Contenedor-de-servlet]]
+### Contenedor de servlet
 La aplicación IPT viene empaquetada con Jetty y por lo tanto no requiere un contenedor de servlets adicional. No obstante, el IPT puede ser desplegado en otro contenedor de servlets (por ejemplo Tomcat) que ya esté en uso. Información acerca de cómo utilizar diferentes contenedores de servlets con el IPT, se puede encontrar [aquí (página en inglés)]( http://code.google.com/p/gbif-providertoolkit/wiki/IPTServerPreparation.).
 
-## [[Instalación del IPT|IPT2ManualNotes.wiki#Instalación-del-IPT]]
-### [[Preparar el Servidor|IPT2ManualNotes.wiki#Preparar-el-Servidor]]
+## Instalación del IPT
+### Preparar el Servidor
 Antes de instalar el IPT, asegúrese de que el servidor previsto para el alojamiento cumpla con las especificaciones mínimas que se describen en las secciones del capítulo de "Requerimientos".
-### [[Descargar el IPT|IPT2ManualNotes.wiki#Descargar-el-IPT]]
+### Descargar el IPT
 La última versión del software del IPT está disponible para su descarga como un archivo con el nombre ipt.war en la [página del IPT (en inglés)]( http://code.google.com/p/gbif-providertoolkit/downloads/list). Se deberá descargar este archivo en el servidor en el que se ejecutará el IPT. Los desarrolladores o quienes deseen utilizar la última revisión del código fuente, deberán consultar la sección “Desarrolladores” del sitio de la wiki del IPT de GBIF en Google Code [Cómo Contribuír (en inglés)] (http://code.google.com/p/gbif-providertoolkit/wiki/HowToContribute).
-### [[Desplegar el IPT en el contenedor de servlet|IPT2ManualNotes.wiki#Desplegar-el-IPT-en-el-contenedor-de-servlet]]
+### Desplegar el IPT en el contenedor de servlet
 Siga el proceso habitual para desplegar una aplicación web en un contenedor de servlets. Una página wiki con mayor información acerca de instalaciones específicas está disponible [aquí (página en inglés)](http://code.google.com/p/gbif-providertoolkit/wiki/IPTServerPreparation).
-### [[Ejecutar la aplicación del IPT|IPT2ManualNotes.wiki#ejecutar-la-Aplicación-del-IPT]]
+### Ejecutar la aplicación del IPT
 Un despliegue exitoso del IPT en el contenedor de servlets, hará que el IPT esté disponible a través de un buscador web en una URL determinada por la URL base del servlet, seguida de /ipt (por ejemplo, http://localhost:8080/ipt). Si la instalación fue exitosa, la página de inicio de la configuración del IPT aparecerá en un buscador utilizando la URL del IPT.
-## [[Configuración inicial del IPT|IPT2ManualNotes.wiki#Configuración-inicial-del-IPT]]
+## Configuración inicial del IPT
 ### Configuración del IPT I
 La primera vez que el IPT sea ejecutado, se presentarán unos pasos simples para preparar el IPT para su uso. La página de instalación del IPT (ver imagen de la pantalla a continuación) es la primera de dos páginas de instalación y requiere una ubicación en la que se puedan almacenar los datos para la instalación del IPT. El formato de la ubicación introducida en la página debe cumplir con el estándar para una ruta absoluta a un directorio en el sistema operativo en el que está instalado el IPT, este formato no soporta rutas relativas. Por ejemplo, utilice una ruta como "c:\datadir" para entornos Windows o "/usr /datadir" para entornos Unix y MacOSX. El IPT debe tener permiso de escritura en la ubicación seleccionada. Si lo tiene, la ruta se puede introducir en el cuadro de texto y luego hacer clic en el botón "Guardar", con lo cual se creará el directorio en caso de que este no exista. Es posible crear primero el directorio de datos con los permisos de escritura adecuados, y a continuación introducir la ruta absoluta al directorio en el cuadro de texto y hacer clic en el botón "Guardar".
 
