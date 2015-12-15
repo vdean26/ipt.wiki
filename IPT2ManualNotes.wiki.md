@@ -194,7 +194,7 @@ Si el paso inicial de asignación de directorio de datos se realizó correctamen
     * **Verificar contraseña** - Una copia exacta de la contraseña tal como se ingresó en el cuadro de texto Contraseña, para confirmar que se haya ingresado correctamente.
 
 
-  * IPT Mode
+  *IPT Mode
 
 Modo del IPT - El modo del IPT determina si los recursos alojados serán o no indexados por GBIF, con el fin de facilitar el acceso público. GBIF recomienda a los administradores del IPT, usar en un principio el modo Prueba para entender el proceso de registro, y luego reinstalarlo en modo Producción para efectuar publicaciones formales. Advertencia: para una instalación dada, esta selección es definitiva y no puede ser cambiada posteriormente. Para cambiar del modo Prueba al modo Producción o viceversa, tendrá que reinstalar su IPT y repetir las configuraciones hechas (véase la sección "Reiniciar" de la Guía de Instalación).
 
