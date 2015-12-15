@@ -4,7 +4,7 @@
 
 # Tabla de contenidos
 + [[Introducción|IPT2ManualNotes.wiki#introducción]]
-  + [[Acerca del IPT de GBIF|IPT2ManualNotes.wiki#acerca-del-IPT-de-GBIF]]
+  + [[Acerca del IPT de GBIF|IPT2ManualNotes.wiki#acerca-del-ipt-de-gbif]]
   + [[¿Cómo usar este manual?|IPT2ManualNotes.wiki#cómo-usar-este-manual]]
 + [[Guía de Instalación|IPT2ManualNotes.wiki#guía-de-instalación]]
   + [[Requerimientos|IPT2ManualNotes.wiki#requerimientos]]
