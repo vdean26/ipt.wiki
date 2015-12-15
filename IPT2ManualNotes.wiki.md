@@ -21,7 +21,7 @@
     + [[Ejecutar la aplicación del IPT|IPT2ManualNotes.wiki#ejecutar-la-aplicación-del-ipt]]
   + [[Configuración inicial del IPT|IPT2ManualNotes.wiki#configuración-inicial-del-ipt]]
     + [[Configuración del IPT I|IPT2ManualNotes.wiki#configuración-del-ipt-1]]
-    + [[Configuración del IPT II|IPT2ManualNotes.wiki#configuración-del-ipt-2]
+    + [[Configuración del IPT II|IPT2ManualNotes.wiki#configuración-del-ipt-2]]
   + [[Reiniciar el IPT|IPT2ManualNotes.wiki#reiniciar-el-ipt]]
 + [[Guía de referencia rápida|IPT2ManualNotes.wiki#guía-de-referencia-rápida]]
   + [[Antes de iniciar|IPT2ManualNotes.wiki#antes-de-iniciar]]
