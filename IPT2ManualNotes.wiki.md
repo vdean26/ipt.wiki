@@ -37,7 +37,7 @@
     + [[Inventario de Recursos registrados|IPT2ManualNotes.wiki#inventario-de-recursos-registrados]]
     + [[Página principal del Recurso|IPT2ManualNotes.wiki#página-principal-del-recurso]]***
       + [[Página de historial de versiones|IPT2ManualNotes.wiki#página-de-historial-de-versiones]]
-  + [[Menú Gestión de Recursos (visible para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú gestión de recursos (visible para usuarios con el rol administrador)]]
+  + [[Menú Gestión de Recursos (visible para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-gestión-de recursos-(visible-para-usuarios-con-el-rol-administrador)]]
     + [[Tabla de Recursos que puede administrar|IPT2ManualNotes.wiki#tabla-de-recursos-que-puede-administrar]]***
     + [[Creación de un Nuevo Recurso|IPT2ManualNotes.wiki#creación-de-un-nuevo-recurso]]
       + [[Cargar un Archivo Darwin Core|IPT2ManualNotes.wiki#cargar-un-archivo-darwin-core]]
@@ -46,12 +46,12 @@
     + [[Editar un Recurso existente|IPT2ManualNotes.wiki#editar-un-recurso-existente]]
     + [[Vista General del Recurso|IPT2ManualNotes.wiki#vista general del recurso]]
       + [[Conjunto de datos|IPT2ManualNotes.wiki#conjunto-de-datos]]
-        + [[Conjunto de datos desde un Archivo|IPT2ManualNotes.wiki#archivo-de-conjunto-de-datos]]***
+        + [[Conjunto de datos desde un Archivo|IPT2ManualNotes.wiki#conjunto-de-datos-desde-un-archivo]]***
         + [[Conjunto de datos desde una Bese de datos|IPT2ManualNotes.wiki#conjunto-de-datos-desde-una-bese-de-datos]]***
       + [[Mapeo Darwin Core|IPT2ManualNotes.wiki#mapeo-darwin-core]]
         + [[Página de vista general del Conjunto de datos|IPT2ManualNotes.wiki#página-de-vista-general-del-conjunto-de-datos]]
         + [[Página de vista general del Mapeo del Conjunto de datos|IPT2ManualNotes.wiki#página-de-vista-general-del-mapeo-del-conjunto-de-datos]]
-        + [[Página de Traducción del Valor|IPT2ManualNotes.wiki#página de-traducción-del-valor]]
+        + [[Página de Traducción del Valor|IPT2ManualNotes.wiki#página-de-traducción-del-valor]]
         + [[Página de Vocabulario Controlado|IPT2ManualNotes.wiki#página-de-vocabulario-controlado]]
       + [[Metadatos|IPT2ManualNotes.wiki#metadatos]]
         + [[Metadatos Básicos|IPT2ManualNotes.wiki#metadatos-básicos]]
@@ -71,7 +71,7 @@
       + [[Migración de un Recurso|IPT2ManualNotes.wiki#migración-de-un-recurso]]
       + [[Administrador del Recurso|IPT2ManualNotes.wiki#administrador-del-recurso]]***
       + [[Eliminar un Recurso|IPT2ManualNotes.wiki#eliminar-un-recurso]]
-  + [[Menú Administración (visible únicamente para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-administración (visible únicamente para usuarios con el rol administrador)]]
+  + [[Menú Administración (visible únicamente para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-administración-(visible-únicamente-para-usuarios-con-el-rol-administrador)]]
     + [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#configuración-de-las-opciones-del-ipt]]
     + [[Publicar todos los Recursos|IPT2ManualNotes.wiki#publicar-todos-los-recursos]]
     + [[Configurar Cuentas de Usuario|IPT2ManualNotes.wiki#configurar-cuentas-de-usuario]]
@@ -90,7 +90,7 @@
     + [[Eliminar una Extensión|IPT2ManualNotes.wiki#eliminar-una-extensión]]
     + [[Actualizar una Extensión|IPT2ManualNotes.wiki#actualizar-una-extensión]]
   + [[Ver actividad del Sistema del IPT|IPT2ManualNotes.wiki#ver-actividad-del-sistema-del-ipt]]
-  + [[Menú Acerca de (visible para todos los usuarios)|IPT2ManualNotes.wiki#menú-acerca-de (visible para todos los usuarios)]]
+  + [[Menú Acerca de (visible para todos los usuarios)|IPT2ManualNotes.wiki#menú-acerca-de-(visible-para-todos-los-usuarios)]]
 + [[Acerca del IPT|IPT2ManualNotes.wiki#acerca-del-ipt]]
   + [[¿Cómo citar este manual?|IPT2ManualNotes.wiki#cómo-citar-este-manual]]
   + [[Derechos de Autor|IPT2ManualNotes.wiki#derechos-de-autor]]
@@ -100,13 +100,13 @@
   + [[Mesa de Ayuda GBIF|IPT2ManualNotes.wiki#mesa-de-ayuda-gbif]]
   + [[Registro GBIF|IPT2ManualNotes.wiki#registro-gbif]]
   + [[Sitio del Código IPT|IPT2ManualNotes.wiki#sitio-del-código-ipt]]
-  + [[Documentación para Desarrolladores del IPT|IPT2ManualNotes.wiki#Documentación-para-Desarrolladores-del-ipt]]
-  + [[Grupo de expertos del IPT en el sitio web de la Comunidad GBIF|IPT2ManualNotes.wiki#Grupo-de-expertos-del-ipt-en-el sitio-web-de-la-Comunidad-gbif]]***
+  + [[Documentación para Desarrolladores del IPT|IPT2ManualNotes.wiki#documentación-para-desarrolladores-del-ipt]]
+  + [[Grupo de expertos del IPT en el sitio web de la Comunidad GBIF|IPT2ManualNotes.wiki#grupo-de-expertos-del-ipt-en-el sitio-web-de-la-Comunidad-gbif]]***
   + [[Seguimiento a problemas del IPT|IPT2ManualNotes.wiki#seguimiento-a-problemas-del-ipt]]
   + [[Lista de correos del IPT|IPT2ManualNotes.wiki#lista-de-correos-del-ipt]]
   + [[Preparación del servidor del IPT|IPT2ManualNotes.wiki#preparación-del-servidor-del-ipt]]
   + [[Bases de Datos soportadas por el IPT|IPT2ManualNotes.wiki#bases-de-datos-soportadas-por-el-ipt]]
-  + [[Instalación de Prueba del IPT|IPT2ManualNotes.wiki#Instalación-de-Prueba-del-ipt]]
+  + [[Instalación de Prueba del IPT|IPT2ManualNotes.wiki#instalación-de-prueba-del-ipt]]
 + [[Referencias|IPT2ManualNotes.wiki#referencias]]
 + [[Glosario|IPT2ManualNotes.wiki#glosario]]
 
