@@ -20,8 +20,8 @@
     + [[Desplegar el IPT en el contenedor de servlet|IPT2ManualNotes.wiki#desplegar-el-ipt-en-el-contenedor-de-servlet]]
     + [[Ejecutar la aplicación del IPT|IPT2ManualNotes.wiki#ejecutar-la-aplicación-del-ipt]]
   + [[Configuración inicial del IPT|IPT2ManualNotes.wiki#configuración-inicial-del-ipt]]
-    + [[Configuración del IPT I|IPT2ManualNotes.wiki#configuración-del-ipt-1]]
-    + [[Configuración del IPT II|IPT2ManualNotes.wiki#configuración-del-ipt-2]]
+    + [[Configuración del IPT I|IPT2ManualNotes.wiki#configuración-del-ipt-I]]
+    + [[Configuración del IPT II|IPT2ManualNotes.wiki#configuración-del-ipt-II]
   + [[Reiniciar el IPT|IPT2ManualNotes.wiki#reiniciar-el-ipt]]
 + [[Guía de referencia rápida|IPT2ManualNotes.wiki#guía-de-referencia-rápida]]
   + [[Antes de iniciar|IPT2ManualNotes.wiki#antes-de-iniciar]]
@@ -46,7 +46,7 @@
     + [[Editar un Recurso existente|IPT2ManualNotes.wiki#editar-un-recurso-existente]]
     + [[Vista General del Recurso|IPT2ManualNotes.wiki#vista general del recurso]]
       + [[Conjunto de datos|IPT2ManualNotes.wiki#conjunto-de-datos]]
-        + [[Conjunto de datos desde un Archivo|IPT2ManualNotes.wiki#archivo-de-conjunto-de-datos]]***
+        + [[Conjunto de datos desde un Archivo|IPT2ManualNotes.wiki#conjunto-de-datos-desde-un-archivoo]]
         + [[Conjunto de datos desde una Bese de datos|IPT2ManualNotes.wiki#conjunto-de-datos-desde-una-bese-de-datos]]***
       + [[Mapeo Darwin Core|IPT2ManualNotes.wiki#mapeo-darwin-core]]
         + [[Página de vista general del Conjunto de datos|IPT2ManualNotes.wiki#página-de-vista-general-del-conjunto-de-datos]]
