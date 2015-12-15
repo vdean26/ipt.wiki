@@ -188,8 +188,7 @@ Si el paso inicial de asignación de directorio de datos se realizó correctamen
     * **Correo electrónico** - La dirección de correo electrónico completa y activa del administrador predeterminado en la instalación del IPT.
     * **Nombre** - El nombre del administrador predeterminado.
     * **Apellido** - El apellido del administrador predeterminado.
-    * **Contraseña ** - Una contraseña para el administrador predeterminado.  
-    **Nota**: La contraseña debe ser segura y estar a salvo de perderse, ya que no es recuperable desde la aplicación del IPT.
+    * **Contraseña ** - Una contraseña para el administrador predeterminado.**Nota**: - La contraseña debe ser segura y estar a salvo de perderse, ya que no es recuperable desde la aplicación del IPT.
     * **Verificar contraseña** - Una copia exacta de la contraseña tal como se ingresó en el cuadro de texto Contraseña, para confirmar que se haya ingresado correctamente.
 
 
