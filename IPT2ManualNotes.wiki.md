@@ -39,7 +39,7 @@
       + [[Página de historial de versiones|IPT2ManualNotes.wiki#página-de-historial-de-versiones]]
   + [[Menú Gestión de Recursos (visible para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú gestión de recursos (visible para usuarios con el rol administrador)]]
     + [[Tabla de Recursos que puede administrar|IPT2ManualNotes.wiki#tabla-de-recursos-que-puede-administrar]]***
-    + [[Creación un Nuevo Recurso|IPT2ManualNotes.wiki#crear-un-nuevo-recurso]]
+    + [[Creación de un Nuevo Recurso|IPT2ManualNotes.wiki#crear-un-nuevo-recurso]]
       + [[Cargar un Archivo Darwin Core|IPT2ManualNotes.wiki#cargar-un-archivo-darwin-core]]
       + [[Cargar una carpeta comprimida con un recurso IPT configurado|IPT2ManualNotes.wiki#cargar-una-carpeta-comprimida con-un-recurso-ipt-configurado]]
       + [[Cargar un archivo de Metadatos|IPT2ManualNotes.wiki#cargar-un-archivo-de-metadatos]]
