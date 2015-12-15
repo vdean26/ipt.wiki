@@ -69,7 +69,7 @@
       + [[Versiones del Archivo Darwin Core|IPT2ManualNotes.wiki#versiones-del-archivo-darwin-core]]
       + [[Visibilidad|IPT2ManualNotes.wiki#visibilidad]]
       + [[Migración de un Recurso|IPT2ManualNotes.wiki#migración-de-un-recurso]]
-      + [[Administrador del Recurso|IPT2ManualNotes.wiki#administrador-del-recurso]]***
+      + [[Administradores de Recursos|IPT2ManualNotes.wiki#administradores-de-recursos]]***
       + [[Eliminar un Recurso|IPT2ManualNotes.wiki#eliminar-un-recurso]]
   + [[Menú Administración (visible únicamente para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-administración-(visible-únicamente-para-usuarios-con-el-rol-administrador)]]
     + [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#configuración-de-las-opciones-del-ipt]]
