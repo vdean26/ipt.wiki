@@ -369,9 +369,7 @@ Por favor recuerde que sólo usuarios con el rol de Administrador u otros tipos 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/es/IPTHomeMetadataOverview.png' />
 
 #### Página de historial de versiones
-Para ver una versión anterior de los metadatos de un recurso, solamente debe añadir al final de la URL el parámetro '&v=n', donde v representa la 'versión' y n es reemplazado por el número de la versión, e.g., "http://ipt.gbif.org/resource.do?r=occ&v=5". De esta forma, pueden ser recuperadas versiones específicas de los archivos EML, RTF y DWCA de un recurso. Tenga en cuenta que el Modo Archivo del IPT debe estar activado para que las versiones anteriores del DWCA sean guardadas (véase la sección [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#Configuración de las opciones del IPT]]).
-
-La tabla del historial de versiones muestra todas las versiones de un recurso que han sido publicadas, permitiendole a los usuarios hacer el seguimiento de los cambios en el recurso a lo largo del tiempo y descargar las versiones previas de datos/metadatos. Solo las versiones con acceso al público pueden ser vistas por usuarios externos, mientras que los administradores del recurso podrán ver todas las versiones. A continuación encontrará mas información acerca de las columnas de la tabla. 
+La tabla del historial de versiones muestra todas las versiones de un recurso que han sido publicadas, permitiendole a los usuarios hacer el seguimiento de los cambios en el recurso a lo largo del tiempo y descargar las versiones previas de datos/metadatos. Tenga en cuenta que el Modo Archivo del IPT debe estar activado para que las versiones anteriores del DWCA sean guardadas (véase la sección [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#Configuración de las opciones del IPT]]).Solo las versiones con acceso al público pueden ser vistas por usuarios externos, mientras que los administradores del recurso podrán ver todas las versiones. A continuación encontrará mas información acerca de las columnas de la tabla. 
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/es/IPTVersionHistoryTable.png' />
 
