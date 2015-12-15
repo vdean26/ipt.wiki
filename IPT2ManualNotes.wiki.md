@@ -114,8 +114,7 @@
 
 # [[Introducción|IPT2ManualNotes.wiki#introducción]]
 
-##Acerca del IPT de GBIF
-
+## Acerca del IPT de GBIF
 El Integrated Publishing Toolkit (IPT) de GBIF es una aplicación web de código abierto, disponible de forma gratuita, que facilita compartir cuatro tipos de información sobre biodiversidad: 
 
 1. Datos primarios sobre registros biológicos
