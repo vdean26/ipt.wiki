@@ -346,8 +346,8 @@ Si hay recursos públicos, estos serán relacionados en una tabla que tiene las 
 * **Logo** - El logo del recurso (se puede configurar en la página "Metadatos Adicionales" de los metadatos del recurso).
 * **Nombre** - El título del recurso tal como figura en el Título de la entrada de los metadatos del recurso. El nombre aparece como un enlace, que abrirá una "Página Visualización de Metadatos" (ver más adelante) para el recurso seleccionado.
 * **Organización** - La organización bajo la cual el recurso ha sido registrado. Si el recurso no está registrado, el valor en la columna de Organización será "No registrado". Revise la información en el encabezado “Organizaciones”, en la sección de "Menú Administración" para obtener más información acerca del registro de las organizaciones y del registro de un recurso en una organización.
-* **Tipo** - El tipo de recurso como figura en la lista desplegable de Tipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#Metadatos Básicos]] de los metadatos del recurso.
-* **Subtype** - El subtipo del recurso como figura en la lista desplegable de Subtipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#Metadatos Básicos]] de los metadatos del recurso.
+* **Tipo** - El tipo de recurso como figura en la lista desplegable de Tipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#metadatos-básicos]] de los metadatos del recurso.
+* **Subtype** - El subtipo del recurso como figura en la lista desplegable de Subtipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#metadatos-básicos]] de los metadatos del recurso.
 * **Registros** - El número de filas de datos de la última publicación del Archivo Darwin Core para el recurso.
 **Última modificación** - Ya sea la fecha en la que fue creado el recurso o la fecha en la que los datos o los metadatos fueron modificados, aquella que sea más reciente.
 * **Última publicación**- La fecha en la que el recurso fue publicado por última vez.
