@@ -311,8 +311,7 @@ La carga de archivos al IPT se puede hacer por medio de dos acciones: [[creando 
 
 El IPT tiene un limite de 100MB para la carga de archivos. Sin embargo no se tienen lìmites de tamaño para los Archivos Darwin Core que se deseen exportar o publicar a través del IPT. Para la carga en el IPT de conjuntos de datos de un tamaño mayor a los 100MB, se recomiendan las siguientes alternativas:
 
-* Complrimir el archivo 
-* (con zip o gzip)
+* Comprimir el archivo (con zip o gzip)
 * Cargar los datos a una de las [[bases de datos soportadas por el IPT (página en iglés)|IPT2DatabaseConnection.wiki]]
 * Dividir el archivo en varias partes
 
