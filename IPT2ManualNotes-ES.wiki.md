@@ -4,7 +4,7 @@
 
 # Tabla de contenidos
 + [[Introducción|IPT2ManualNotes.wiki#introducción]]
-  + [[Acerca del IPT de GBIF|IPT2ManualNotes.wiki#acerca-del-IPT-de-gbif]]
+  + [[Acerca del IPT de GBIF|IPT2ManualNotes.wiki#acerca-del-ipt-de-gbif]]
   + [[¿Cómo usar este manual?|IPT2ManualNotes.wiki#cómo-usar-este-manual]]
 + [[Guía de Instalación|IPT2ManualNotes.wiki#guía-de-instalación]]
   + [[Requerimientos|IPT2ManualNotes.wiki#requerimientos]]
@@ -20,8 +20,8 @@
     + [[Desplegar el IPT en el contenedor de servlet|IPT2ManualNotes.wiki#desplegar-el-ipt-en-el-contenedor-de-servlet]]
     + [[Ejecutar la aplicación del IPT|IPT2ManualNotes.wiki#ejecutar-la-aplicación-del-ipt]]
   + [[Configuración inicial del IPT|IPT2ManualNotes.wiki#configuración-inicial-del-ipt]]
-    + [[Configuración del IPT I|IPT2ManualNotes.wiki#configuración-del-ipt-1]]
-    + [[Configuración del IPT II|IPT2ManualNotes.wiki#configuración-del-ipt-2]]
+    + [[Configuración del IPT I|IPT2ManualNotes.wiki#configuración-del-ipt-i]]
+    + [[Configuración del IPT II|IPT2ManualNotes.wiki#configuración-del-ipt-ii]]
   + [[Reiniciar el IPT|IPT2ManualNotes.wiki#reiniciar-el-ipt]]
 + [[Guía de referencia rápida|IPT2ManualNotes.wiki#guía-de-referencia-rápida]]
   + [[Antes de iniciar|IPT2ManualNotes.wiki#antes-de-iniciar]]
@@ -31,13 +31,13 @@
     + [[Controles que aparecen en todas las páginas|IPT2ManualNotes.wiki#controles-que-aparecen-en-todas-las-páginas]]
       + [[Encabezado|IPT2ManualNotes.wiki#encabezado]]
       + [[Pie de página|IPT2ManualNotes.wiki#pie-de-página]]
-  + [[Menú de Inicio (visible para todos los usuarios)|IPT2ManualNotes.wiki#menú-de-inicio-(visible para todos los usuarios)]]
-    + [[Tabla de recursos Públicos|IPT2ManualNotes.wiki#tabla-de-recursos-disponibles]]
+  + [[Menú de Inicio (visible para todos los usuarios)|IPT2ManualNotes.wiki#menú-de-inicio-visible-para-todos-los-usuarios]]
+    + [[Tabla de recursos Públicos|IPT2ManualNotes.wiki#tabla-de-recursos-públicos]]
     + [[RSS feed|IPT2ManualNotes.wiki#rss-feed]]
     + [[Inventario de Recursos registrados|IPT2ManualNotes.wiki#inventario-de-recursos-registrados]]
     + [[Página principal del Recurso|IPT2ManualNotes.wiki#página-principal-del-recurso]]***
       + [[Página de historial de versiones|IPT2ManualNotes.wiki#página-de-historial-de-versiones]]
-  + [[Menú Gestión de Recursos (visible para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú gestión de recursos (visible para usuarios con el rol administrador)]]
+  + [[Menú Gestión de Recursos (visible para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-gestión-de-recursos-visible-para-usuarios-con-el-rol-administrador]]
     + [[Tabla de Recursos que puede administrar|IPT2ManualNotes.wiki#tabla-de-recursos-que-puede-administrar]]***
     + [[Creación un Nuevo Recurso|IPT2ManualNotes.wiki#crear-un-nuevo-recurso]]
       + [[Cargar un Archivo Darwin Core|IPT2ManualNotes.wiki#cargar-un-archivo-darwin-core]]
@@ -46,7 +46,7 @@
     + [[Editar un Recurso existente|IPT2ManualNotes.wiki#editar-un-recurso-existente]]
     + [[Vista General del Recurso|IPT2ManualNotes.wiki#vista general del recurso]]
       + [[Conjunto de datos|IPT2ManualNotes.wiki#conjunto-de-datos]]
-        + [[Conjunto de datos desde un Archivo|IPT2ManualNotes.wiki#archivo-de-conjunto-de-datos]]***
+        + [[Conjunto de datos desde un Archivo|IPT2ManualNotes.wiki#conjunto-de-datos-desde-un-archivoo]]
         + [[Conjunto de datos desde una Bese de datos|IPT2ManualNotes.wiki#conjunto-de-datos-desde-una-bese-de-datos]]***
       + [[Mapeo Darwin Core|IPT2ManualNotes.wiki#mapeo-darwin-core]]
         + [[Página de vista general del Conjunto de datos|IPT2ManualNotes.wiki#página-de-vista-general-del-conjunto-de-datos]]
@@ -69,9 +69,9 @@
       + [[Versiones del Archivo Darwin Core|IPT2ManualNotes.wiki#versiones-del-archivo-darwin-core]]
       + [[Visibilidad|IPT2ManualNotes.wiki#visibilidad]]
       + [[Migración de un Recurso|IPT2ManualNotes.wiki#migración-de-un-recurso]]
-      + [[Administrador del Recurso|IPT2ManualNotes.wiki#administrador-del-recurso]]***
+      + [[Administradores de Recursos|IPT2ManualNotes.wiki#administradores-de-recursos]]***
       + [[Eliminar un Recurso|IPT2ManualNotes.wiki#eliminar-un-recurso]]
-  + [[Menú Administración (visible únicamente para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-administración (visible únicamente para usuarios con el rol administrador)]]
+  + [[Menú Administración (visible únicamente para usuarios con el rol Administrador)|IPT2ManualNotes.wiki#menú-administración-visible-únicamente-para-usuarios-con-el-rol-administrador]]
     + [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#configuración-de-las-opciones-del-ipt]]
     + [[Publicar todos los Recursos|IPT2ManualNotes.wiki#publicar-todos-los-recursos]]
     + [[Configurar Cuentas de Usuario|IPT2ManualNotes.wiki#configurar-cuentas-de-usuario]]
@@ -90,7 +90,7 @@
     + [[Eliminar una Extensión|IPT2ManualNotes.wiki#eliminar-una-extensión]]
     + [[Actualizar una Extensión|IPT2ManualNotes.wiki#actualizar-una-extensión]]
   + [[Ver actividad del Sistema del IPT|IPT2ManualNotes.wiki#ver-actividad-del-sistema-del-ipt]]
-  + [[Menú Acerca de (visible para todos los usuarios)|IPT2ManualNotes.wiki#menú-acerca-de (visible para todos los usuarios)]]
+  + [[Menú Acerca de (visible para todos los usuarios)|IPT2ManualNotes.wiki#menú-acerca-de visible para todos los usuarios]]
 + [[Acerca del IPT|IPT2ManualNotes.wiki#acerca-del-ipt]]
   + [[¿Cómo citar este manual?|IPT2ManualNotes.wiki#cómo-citar-este-manual]]
   + [[Derechos de Autor|IPT2ManualNotes.wiki#derechos-de-autor]]
@@ -100,20 +100,19 @@
   + [[Mesa de Ayuda GBIF|IPT2ManualNotes.wiki#mesa-de-ayuda-gbif]]
   + [[Registro GBIF|IPT2ManualNotes.wiki#registro-gbif]]
   + [[Sitio del Código IPT|IPT2ManualNotes.wiki#sitio-del-código-ipt]]
-  + [[Documentación para Desarrolladores del IPT|IPT2ManualNotes.wiki#Documentación-para-Desarrolladores-del-ipt]]
-  + [[Grupo de expertos del IPT en el sitio web de la Comunidad GBIF|IPT2ManualNotes.wiki#Grupo-de-expertos-del-ipt-en-el sitio-web-de-la-Comunidad-gbif]]***
+  + [[Documentación para Desarrolladores del IPT|IPT2ManualNotes.wiki#documentación-para-desarrolladores-del-ipt]]
+  + [[Grupo de expertos del IPT en el sitio web de la Comunidad GBIF|IPT2ManualNotes.wiki#grupo-de-expertos-del-ipt-en-el sitio-web-de-la-comunidad-gbif]]***
   + [[Seguimiento a problemas del IPT|IPT2ManualNotes.wiki#seguimiento-a-problemas-del-ipt]]
   + [[Lista de correos del IPT|IPT2ManualNotes.wiki#lista-de-correos-del-ipt]]
   + [[Preparación del servidor del IPT|IPT2ManualNotes.wiki#preparación-del-servidor-del-ipt]]
   + [[Bases de Datos soportadas por el IPT|IPT2ManualNotes.wiki#bases-de-datos-soportadas-por-el-ipt]]
-  + [[Instalación de Prueba del IPT|IPT2ManualNotes.wiki#Instalación-de-Prueba-del-ipt]]
+  + [[Instalación de Prueba del IPT|IPT2ManualNotes.wiki#instalación-de-prueba-del-ipt]]
 + [[Referencias|IPT2ManualNotes.wiki#referencias]]
 + [[Glosario|IPT2ManualNotes.wiki#glosario]]
 
 ---
 
-# [[Introducción|IPT2ManualNotes.wiki#introducción]]
-
+# Introducción
 ## Acerca del IPT de GBIF
 
 El Integrated Publishing Toolkit (IPT) de GBIF es una aplicación web de código abierto, disponible de forma gratuita, que facilita compartir cuatro tipos de información sobre biodiversidad: 
@@ -125,7 +124,7 @@ El Integrated Publishing Toolkit (IPT) de GBIF es una aplicación web de código
 
 Una instancia del IPT, así como los datos y metadatos registrados a través del mismo, están conectados al Sistema Global de Descubrimiento de Recursos sobre Biodiversidad (GBRDS, conocido también como el Registro GBIF), indexados por consulta a través de la red y el portal GBIF, y disponibles para uso público. Puede encontrar más información sobre el IPT de GBIF en http://www.gbif.org/informatics/infrastructure/publishing/.
 
-Fundada y financiada por los gobiernos en el año 2001, la Infraestructura Mundial de Información en Biodiversidad (GBIF) es la iniciativa multilateral más grande del mundo, creada para facilitar el acceso libre a datos sobre biodiversidad a través de Internet. Entre los diversos [aliados de GBIF](http://www.gbif.org/participation/participant-list) se incluyen principalmente países y organizaciones internacionales. GBIF también ha constituido alianzas formales con importantes organismos que son producto de tratados internacionales. La misión de GBIF consiste en promover y facilitar el acceso libre y gratuito a datos sobre biodiversidad en todo el mundo, a través de Internet, para apoyar a la ciencia, la conservación y el desarrollo sostenible. Puede obtener más información acerca de GBIF en http://www.gbif.org/.
+Fundada y financiada por los gobiernos en el año 2001, la Infraestructura Mundial de Información en Biodiversidad (GBIF) es la iniciativa multilateral más grande del mundo, creada para facilitar el acceso libre a datos sobre biodiversidad a través de Internet. Entre los diversos [Aliados de GBIF](http://www.gbif.org/participation/participant-list) se incluyen principalmente países y organizaciones internacionales. GBIF también ha constituido alianzas formales con importantes organismos que son producto de tratados internacionales. La misión de GBIF consiste en promover y facilitar el acceso libre y gratuito a datos sobre biodiversidad en todo el mundo, a través de Internet, para apoyar a la ciencia, la conservación y el desarrollo sostenible. Puede obtener más información acerca de GBIF en http://www.gbif.org/.
 
 Múltiples factores han servido como motivación para que GBIF lidere el desarrollo del IPT:
   * Las limitaciones de aplicaciones y protocolos anteriores (DiGIR, TAPIR, ABCD) para publicar y transferir fácilmente conjuntos de datos de gran tamaño;
@@ -134,7 +133,7 @@ Múltiples factores han servido como motivación para que GBIF lidere el desarro
   * La necesidad de ofrecer beneficios y servicios adicionales a los publicadores de datos para incentivar la publicación;
   * La carencia de herramientas apropiadas para la publicación de determinado tipo de datos sobre biodiversidad, tales como nombres, listas de chequeo y metadatos.
 
-## [[¿Cómo usar este manual?|IPT2ManualNotes.wiki#¿Cómo-usar-este-manual?]]
+## ¿Cómo usar este manual?
 Este manual consta de tres componentes principales: una introducción con información de contexto, una serie de tutoriales y una completa guía de referencia, incluyendo la sección "Guía de Instalación" y unas secciones que describen detalladamente los diferentes elementos de la herramienta.
 
 Se invita a todos los usuarios a revisar esta sección introductoria y a que posteriormente, dependiendo del papel que cumplan en la instalación del IPT, se dirijan a las secciones específicas. El IPT (y este manual) distingue tres tipos de usuarios:
@@ -145,33 +144,33 @@ Se invita a todos los usuarios a revisar esta sección introductoria y a que pos
 
 ---
 
-# [[Guía de Instalación|IPT2ManualNotes.wiki#Guía-de-Instalación]]
-Esta "Guía de Instalación" está dirigida a aquellos interesados quienes por primera vez, instalarán y ejecutarán una instancia IPT. Si desea ver una instalación funcional del IPT, puede utilizar el ejemplo de prueba para el público de la última versión general en http://ipt.gbif.org/. De ser así, deberán consultar la [[Guía de referencia rápida|IPT2ManualNotes.wiki#guía-de-referencia-rápida]] para obtener detalles sobre cómo utilizar las pantallas que visualizarán. Los desarrolladores que deseen trabajar con la última revisión del código fuente deberán consultar la sección “Desarrolladores” del sitio de la wiki del IPT de GBIF en Google Code (http://code.google.com/p/gbif-providertoolkit/wiki/HowToContribute).
+# Guía de Instalación
+Esta "Guía de Instalación" está dirigida a aquellos interesados quienes por primera vez, instalarán y ejecutarán una instancia IPT. Si desea ver una instalación funcional del IPT, puede utilizar el ejemplo de prueba para el público de la última versión general en http://ipt.gbif.org/. De ser así, deberán consultar la [[Guía de referencia rápida|IPT2ManualNotes.wiki#guía-de-referencia-rápida]] para obtener detalles sobre cómo utilizar las pantallas que visualizarán. Los desarrolladores que deseen trabajar con la última revisión del código fuente deberán consultar la sección [Cómo contribuir(página en inglés)](http://code.google.com/p/gbif-providertoolkit/wiki/HowToContribute) del sitio de la wiki del IPT de GBIF en Google Code. 
 
-## [[Requerimientos|IPT2ManualNotes.wiki#requerimientos]]
-### [[Conexión a Internet|IPT2ManualNotes.wiki#Conexión-a-Internet]]
+## Requerimientos
+### Conexión a Internet
 El IPT está diseñado bajo el supuesto que el servidor desde el cual se ejecuta, cuenta con una conexión constante a Internet. Aunque muchas de las funciones del IPT trabajan incluso cuando no hay conexión, algunos aspectos del IPT (registro en GBIF, instalación de una extensión, vocabularios controlados, y bases de datos externas para datos de origen), requieren comunicación con recursos externos de Internet. Desde la perspectiva de la administración del IPT, la velocidad de la conexión a Internet sólo afecta a este tipo de comunicaciones. El acceso a la aplicación web del IPT y sus servicios por fuera de una intranet local, también requiere conectividad constante, y una conexión lenta puede tener efectos adversos sobre estos aspectos, sobre todo cuando se transfieran conjuntos de datos de gran tamaño.
-### [[URL fija|IPT2ManualNotes.wiki#URL-fija]]
+### URL fija
 A pesar de que puede ser utilizado simplemente como una herramienta para generar archivos Darwin Core (ver http://rs.tdwg.org/dwc/terms/guides/text/), el IPT fue diseñado para ser una aplicación y un servicio web de descubrimiento y acceso. Para apoyar esta funcionalidad, el servidor en el que está instalado el IPT debe facilitar el acceso a las aplicaciones y servicios a través de una URL estable.
-### [[Memoria|IPT2ManualNotes.wiki#Memoria]]
+### Memoria
 El servidor que aloja la instalación del IPT debe tener como mínimo, 256 MB de memoria RAM disponibles para la aplicación.
-### [[Espacio en disco|IPT2ManualNotes.wiki#Espacio-en-disco]]
+### Espacio en disco
 El espacio requerido por la aplicación del IPT es menor a 20 MB. El contenido del directorio de datos del IPT después de la instalación, requiere menos de 1 MB de almacenamiento en disco, generados por el IPT. No obstante, el contenido del directorio de datos crecerá a medida que se creen recursos, y requerirá un espacio equivalente al tamaño de los archivos o tablas que contienen los conjuntos de datos importados. Una estimación razonable para el tamaño de un conjunto de datos relativamente nutrido, es de un kilobyte por registro. El uso normal del IPT anexa información a los archivos de registro, que crecerán con el tiempo, pero que generalmente requieren un mínimo espacio en disco.
-### [[Java|IPT2ManualNotes.wiki#java]]
+### Java
 El servidor que aloja el IPT debe tener una versión de Java 6 o más reciente, instalada y en funcionamiento antes de la instalación del IPT.
-### [[Contenedor de servlet|IPT2ManualNotes.wiki#Contenedor-de-servlet]]
+### Contenedor de servlet
 La aplicación IPT viene empaquetada con Jetty y por lo tanto no requiere un contenedor de servlets adicional. No obstante, el IPT puede ser desplegado en otro contenedor de servlets (por ejemplo Tomcat) que ya esté en uso. Información acerca de cómo utilizar diferentes contenedores de servlets con el IPT, se puede encontrar [aquí (página en inglés)]( http://code.google.com/p/gbif-providertoolkit/wiki/IPTServerPreparation.).
 
-## [[Instalación del IPT|IPT2ManualNotes.wiki#Instalación-del-IPT]]
-### [[Preparar el Servidor|IPT2ManualNotes.wiki#Preparar-el-Servidor]]
+## Instalación del IPT
+### Preparar el Servidor
 Antes de instalar el IPT, asegúrese de que el servidor previsto para el alojamiento cumpla con las especificaciones mínimas que se describen en las secciones del capítulo de "Requerimientos".
-### [[Descargar el IPT|IPT2ManualNotes.wiki#Descargar-el-IPT]]
+### Descargar el IPT
 La última versión del software del IPT está disponible para su descarga como un archivo con el nombre ipt.war en la [página del IPT (en inglés)]( http://code.google.com/p/gbif-providertoolkit/downloads/list). Se deberá descargar este archivo en el servidor en el que se ejecutará el IPT. Los desarrolladores o quienes deseen utilizar la última revisión del código fuente, deberán consultar la sección “Desarrolladores” del sitio de la wiki del IPT de GBIF en Google Code [Cómo Contribuír (en inglés)] (http://code.google.com/p/gbif-providertoolkit/wiki/HowToContribute).
-### [[Desplegar el IPT en el contenedor de servlet|IPT2ManualNotes.wiki#Desplegar-el-IPT-en-el-contenedor-de-servlet]]
+### Desplegar el IPT en el contenedor de servlet
 Siga el proceso habitual para desplegar una aplicación web en un contenedor de servlets. Una página wiki con mayor información acerca de instalaciones específicas está disponible [aquí (página en inglés)](http://code.google.com/p/gbif-providertoolkit/wiki/IPTServerPreparation).
-### [[Ejecutar la aplicación del IPT|IPT2ManualNotes.wiki#ejecutar-la-Aplicación-del-IPT]]
+### Ejecutar la aplicación del IPT
 Un despliegue exitoso del IPT en el contenedor de servlets, hará que el IPT esté disponible a través de un buscador web en una URL determinada por la URL base del servlet, seguida de /ipt (por ejemplo, http://localhost:8080/ipt). Si la instalación fue exitosa, la página de inicio de la configuración del IPT aparecerá en un buscador utilizando la URL del IPT.
-## [[Configuración inicial del IPT|IPT2ManualNotes.wiki#Configuración-inicial-del-IPT]]
+## Configuración inicial del IPT
 ### Configuración del IPT I
 La primera vez que el IPT sea ejecutado, se presentarán unos pasos simples para preparar el IPT para su uso. La página de instalación del IPT (ver imagen de la pantalla a continuación) es la primera de dos páginas de instalación y requiere una ubicación en la que se puedan almacenar los datos para la instalación del IPT. El formato de la ubicación introducida en la página debe cumplir con el estándar para una ruta absoluta a un directorio en el sistema operativo en el que está instalado el IPT, este formato no soporta rutas relativas. Por ejemplo, utilice una ruta como "c:\datadir" para entornos Windows o "/usr /datadir" para entornos Unix y MacOSX. El IPT debe tener permiso de escritura en la ubicación seleccionada. Si lo tiene, la ruta se puede introducir en el cuadro de texto y luego hacer clic en el botón "Guardar", con lo cual se creará el directorio en caso de que este no exista. Es posible crear primero el directorio de datos con los permisos de escritura adecuados, y a continuación introducir la ruta absoluta al directorio en el cuadro de texto y hacer clic en el botón "Guardar".
 
@@ -189,14 +188,9 @@ Si el paso inicial de asignación de directorio de datos se realizó correctamen
     * **Correo electrónico** - La dirección de correo electrónico completa y activa del administrador predeterminado en la instalación del IPT.
     * **Nombre** - El nombre del administrador predeterminado.
     * **Apellido** - El apellido del administrador predeterminado.
-    * **Contraseña ** - Una contraseña para el administrador predeterminado.  
-    **Nota**: La contraseña debe ser segura y estar a salvo de perderse, ya que no es recuperable desde la aplicación del IPT.
+    * **Contraseña** - Una contraseña para el administrador predeterminado. **Nota**: - La contraseña debe ser segura y estar a salvo de perderse, ya que no es recuperable desde la aplicación del IPT.
     * **Verificar contraseña** - Una copia exacta de la contraseña tal como se ingresó en el cuadro de texto Contraseña, para confirmar que se haya ingresado correctamente.
-
-
-  * IPT Mode
-
-Modo del IPT - El modo del IPT determina si los recursos alojados serán o no indexados por GBIF, con el fin de facilitar el acceso público. GBIF recomienda a los administradores del IPT, usar en un principio el modo Prueba para entender el proceso de registro, y luego reinstalarlo en modo Producción para efectuar publicaciones formales. Advertencia: para una instalación dada, esta selección es definitiva y no puede ser cambiada posteriormente. Para cambiar del modo Prueba al modo Producción o viceversa, tendrá que reinstalar su IPT y repetir las configuraciones hechas (véase la sección "Reiniciar" de la Guía de Instalación).
+  * Modo del IPT - El modo del IPT determina si los recursos alojados serán o no indexados por GBIF, con el fin de facilitar el acceso público. GBIF recomienda a los administradores del IPT, usar en un principio el modo Prueba para entender el proceso de registro, y luego reinstalarlo en modo Producción para efectuar publicaciones formales. Advertencia: para una instalación dada, esta selección es definitiva y no puede ser cambiada posteriormente. Para cambiar del modo Prueba al modo Producción o viceversa, tendrá que reinstalar su IPT y repetir las configuraciones hechas (véase la sección "Reiniciar" de la Guía de Instalación).
 
     * **Modo del IPT** - Elija entre el modo Prueba y el modo Producción. El Modo Prueba (Test) es para evaluar el IPT o para ejecutarlo en un escenario de entrenamiento. Los registros se realizarán en un Registro de prueba y los recursos no serán indexados. Por otro lado, el Modo Producción (Production) es para publicar recursos formalmente; donde los recursos son registrados en el Registro GBIF y serán indexados.
     * **URL Base para este IPT** - La URL que dirige a la raíz de instalación de este IPT. La dirección URL es detectada automáticamente en la medida de lo posible, pero debe ser cambiada en los sistemas de producción para ser accesible a través de Internet, de manera que el IPT pueda funcionar plenamente. Configurando la URL base del IPT para utilizar el localhost, por ejemplo, no permitirá que la instancia del IPT sea registrada en GBIF, no permitirá que el IPT esté asociado con una organización y que los recursos sean de acceso público.
@@ -323,7 +317,7 @@ Encabezado, sesión iniciada, idioma español seleccionado para la interfaz de u
 * **Iniciar sesión** - Un usuario que se ha creado en esta instancia del IPT, puede iniciar sesión ingresando la dirección de correo electrónico y contraseña en la esquina superior derecha de la página, y haciendo clic en el vínculo "Iniciar sesión". Nuevos usuarios podrán ser creados únicamente por un usuario existente que tiene el rol Administrador. El proceso de creación de los nuevos usuarios se explica en el encabezado "Configurar Cuentas de Usuario" en la sección "Menú Administración". El proceso de iniciar el IPT asignará el rol Administrador al primer usuario.
 * **Cerrar sesión** - Si alguien inicia sesión en el IPT, la dirección de correo electrónico de la persona que se registra se mostrará en la esquina superior derecha de la página, junto con el enlace "Cerrar sesión".
 * **Cuenta** - Para visualizar este enlace y la página a la que conduce, debe iniciar sesión en el IPT. La página muestra los detalles de la información de la cuenta para la persona que inicia sesión en el IPT y permite que estos sean cambiados. Los detalles de los elementos de esta página se podrán encontrar en el encabezado "Configurar Cuentas de Usuario" en la sección "Menú Administración".
-* **Selección del idioma** - En la esquina superior derecha de la página está el nombre del idioma en el que se visualiza actualmente el IPT. El IPT se visualizará predeterminadamente en idioma inglés. El idioma de la interfaz del usuario se puede cambiar haciendo clic en el idioma deseado, si está disponible. GBIF busca activamente que el IPT sea traducido a otros idiomas. Para obtener más información, consulte la sección "Cómo contribuir" del sitio de la wiki del IPT de GBIF en Google Code (http://code.google.com/p/gbif-providertoolkit/wiki/HowToContribute).
+* **Selección del idioma** - En la esquina superior derecha de la página está el nombre del idioma en el que se visualiza actualmente el IPT. El IPT se visualizará predeterminadamente en idioma inglés. El idioma de la interfaz del usuario se puede cambiar haciendo clic en el idioma deseado, si está disponible. GBIF busca activamente que el IPT sea traducido a otros idiomas. Para obtener más información, consulte la sección [Cómo contribuir (página en ingés)](http://code.google.com/p/gbif-providertoolkit/wiki/HowToContribute) del sitio de la wiki del IPT de GBIF en Google Code.
 
 
 #### Pie de Página
@@ -332,7 +326,7 @@ La sección "Pie de Página" del IPT aparece en la parte inferior de la mayoría
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/es/IPTFooter.png' />
 
 * **Versión** - A la izquierda de "Pie de Página" en la parte inferior de la página se encuentra la versión del IPT que se está ejecutando en el momento. La información de la versión se puede utilizar para determinar qué características están incluidas en el IPT y los errores existentes. Esta es la información de la versión que se solicita al momento de generar los informes de error.
-* **Acerca del proyecto IPT** - Este enlace lleva al sitio en Google Code (http://code.google.com/p/gbif-providertoolkit/), donde puede obtener información adicional sobre el IPT, incluyendo la última versión de este manual, temas pendientes, código fuente, y documentación relacionada.
+* **Acerca del proyecto IPT** - Este enlace lleva al [sitio web en Google Code de IPT (en inglés)](http://code.google.com/p/gbif-providertoolkit/), donde puede obtener información adicional sobre el IPT, incluyendo la última versión de este manual, temas pendientes, código fuente, y documentación relacionada.
 * **Manual de Usuario** - Este enlace abrirá la versión más reciente publicada en línea del Manual de Usuario del IPT.
 * [**Reportar un error**](https://github.com/gbif/ipt/issues/new) -  Este enlace abrirá la [lista de los temas pendientes para el IPT](http://code.google.com/p/gbif-providertoolkit/issues/list/). Si cree que ha encontrado un error, revise la lista de problemas conocidos para verificar si este error ya ha sido reportado. Si es así, es posible añadir nueva información a manera de comentario al reporte de error existente, lo cual podría ayudar a los ingenieros a diagnosticar y corregir el problema. Si en la lista no hay ningún error similar al que encontró en el IPT, puede crear un nuevo informe de errores, haga clic en el enlace "Nuevos Errores". Al reportar un nuevo error, se recomienda incluir la versión del IPT que está utilizando (ver la explicación de "Versión").**************
 * [**Solicitar nueva característica**](https://github.com/gbif/ipt/issues/new) - Este enlace abre un formulario específico de la sección [Seguimiento de errores(en inglés)](http://code.google.com/p/gbif-providertoolkit/issues/entry?template=Feature%20request) del IPT que puede ser diligenciado para solicitar una opción con la que el IPT no cuente actualmente.
@@ -352,8 +346,8 @@ Si hay recursos públicos, estos serán relacionados en una tabla que tiene las 
 * **Logo** - El logo del recurso (se puede configurar en la página "Metadatos Adicionales" de los metadatos del recurso).
 * **Nombre** - El título del recurso tal como figura en el Título de la entrada de los metadatos del recurso. El nombre aparece como un enlace, que abrirá una "Página Visualización de Metadatos" (ver más adelante) para el recurso seleccionado.
 * **Organización** - La organización bajo la cual el recurso ha sido registrado. Si el recurso no está registrado, el valor en la columna de Organización será "No registrado". Revise la información en el encabezado “Organizaciones”, en la sección de "Menú Administración" para obtener más información acerca del registro de las organizaciones y del registro de un recurso en una organización.
-* **Tipo** - El tipo de recurso como figura en la lista desplegable de Tipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#Metadatos Básicos]] de los metadatos del recurso.
-* **Subtype** - El subtipo del recurso como figura en la lista desplegable de Subtipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#Metadatos Básicos]] de los metadatos del recurso.
+* **Tipo** - El tipo de recurso como figura en la lista desplegable de Tipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#metadatos-básicos]] de los metadatos del recurso.
+* **Subtype** - El subtipo del recurso como figura en la lista desplegable de Subtipo en la página [[Metadatos Básicos|IPT2ManualNotes.wiki#metadatos-básicos]] de los metadatos del recurso.
 * **Registros** - El número de filas de datos de la última publicación del Archivo Darwin Core para el recurso.
 **Última modificación** - Ya sea la fecha en la que fue creado el recurso o la fecha en la que los datos o los metadatos fueron modificados, aquella que sea más reciente.
 * **Última publicación**- La fecha en la que el recurso fue publicado por última vez.
@@ -375,9 +369,7 @@ Por favor recuerde que sólo usuarios con el rol de Administrador u otros tipos 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/es/IPTHomeMetadataOverview.png' />
 
 #### Página de historial de versiones
-Para ver una versión anterior de los metadatos de un recurso, solamente debe añadir al final de la URL el parámetro '&v=n', donde v representa la 'versión' y n es reemplazado por el número de la versión, e.g., "http://ipt.gbif.org/resource.do?r=occ&v=5". De esta forma, pueden ser recuperadas versiones específicas de los archivos EML, RTF y DWCA de un recurso. Tenga en cuenta que el Modo Archivo del IPT debe estar activado para que las versiones anteriores del DWCA sean guardadas (véase la sección [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#Configuración de las opciones del IPT]]).
-
-La tabla del historial de versiones muestra todas las versiones de un recurso que han sido publicadas, permitiendole a los usuarios hacer el seguimiento de los cambios en el recurso a lo largo del tiempo y descargar las versiones previas de datos/metadatos. Solo las versiones con acceso al público pueden ser vistas por usuarios externos, mientras que los administradores del recurso podrán ver todas las versiones. A continuación encontrará mas información acerca de las columnas de la tabla. 
+La tabla del historial de versiones muestra todas las versiones de un recurso que han sido publicadas, permitiendole a los usuarios hacer el seguimiento de los cambios en el recurso a lo largo del tiempo y descargar las versiones previas de datos/metadatos. Tenga en cuenta que el Modo Archivo del IPT debe estar activado para que las versiones anteriores del DWCA sean guardadas (véase la sección [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#Configuración de las opciones del IPT]]).Solo las versiones con acceso al público pueden ser vistas por usuarios externos, mientras que los administradores del recurso podrán ver todas las versiones. A continuación encontrará mas información acerca de las columnas de la tabla. 
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/es/IPTVersionHistoryTable.png' />
 
@@ -912,7 +904,8 @@ Cada recurso tiene uno o más administradores asignados de forma explícita a qu
 #### Eliminar un Recurso
 Al hacer clic en el botón "Eliminar" en la página "Vista General del Recurso", se eliminará el recurso del IPT y todos los documentos relacionados del sistema de archivos. Si va a quitar un recurso que ha sido registrado en GBIF, también debe informar a la "Mesa de Ayuda GBIF" (helpdesk@gbif.org) para que sea eliminado del registro. Si desea conservar la información del recurso, y eliminar el recurso del IPT, haga una copia de la carpeta del recurso en un lugar seguro fuera de la estructura del directorio IPT. El nombre de la carpeta para el recurso es el mismo que el nombre corto del recurso, y se puede encontrar en la carpeta denominada "Recursos" en el directorio de datos del IPT. Un recurso guardado de esta manera se puede volver a integrar en el IPT o en una instancia distinta del IPT, siguiendo el procedimiento descrito en la sección "Carpeta de configuración de la integración de un recurso existente" bajo el encabezado "Crear un nuevo recurso" en la sección “Menú Gestión de Recursos".
 
-## Menú Administración (visible únicamente para usuarios que tienen el rol Administrador)
+## Menú Administración (visible únicamente para usuarios con el rol Administrador)
+
 Esta sección describe cada una de las funciones que están disponibles desde el "Menú Administración". Haciendo clic sobre Administración, se abre una página (ver imagen a continuación) desde la cual cada una de estas tareas administrativas puede ser revisada, haciendo clic sobre el botón apropiado. Note que el botón marcado como “Organizaciones”, predeterminadamente permanecerá deshabilitado hasta que las opciones de Registro GBIF hayan sido establecidas.
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v205/es/IPTAdminBeforeRegistration.png' />
@@ -1010,7 +1003,7 @@ Una vez el IPT haya sido registrado en el Registro GBIF, la página permitirá a
 ## Configurar Organizaciones
 La página no está disponible hasta que el IPT haya sido registrado exitosamente en el Registro GBIF (véase información bajo el encabezado “Configurar Opciones para el Registro GBIF” de la sección “Menú Administración”). Una vez registrado, esta página muestra una lista de organizaciones que pueden ser asociadas con los recursos en este IPT. Un IPT tiene datos alojados para otras organizaciones y para que estas puedan ser asociadas, deben configurarse antes que puedan ser usadas. 
 
-Un IPT capaz de asignar DOIs a los recursos, también debe tener las organización configurada con una cuenta en DataCite o EZID.*********Para que la organización sea configurada con las cuentas de DataCite o EZID, no es necesario que la organización esté en capacidad de publicar recursos (estar asociada a algún recurso). Solo puede utilizarse una cuenta de DataCite o EZID a la vez para realizar el registro de los DOIs, y el modo de archivo del IPT debe estar encendido (por favor consulte la sección [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#Configuración de las opciones del IPT]] ) para más información acerca del modo de archivo). La lista de organizaciones muestra cuales han sido configuradas con una cuenta en DataCite o EZID, y cual ha  sido seleccionada para el registro de los DOIs para todos los recursos correspondientes********* en este IPT.
+Un IPT capaz de asignar DOIs a los recursos, también debe tener las organización configurada con una cuenta en DataCite o EZID.Para que la organización sea configurada con las cuentas de DataCite o EZID, no es necesario que la organización esté en capacidad de publicar recursos (estar asociada a algún recurso). Solo puede utilizarse una cuenta de DataCite o EZID a la vez para realizar el registro de los DOIs, y el modo de archivo del IPT debe estar encendido (por favor consulte la sección [[Configuración de las opciones del IPT|IPT2ManualNotes.wiki#Configuración de las opciones del IPT]] ) para más información acerca del modo de archivo). La lista de organizaciones muestra cuales han sido configuradas con una cuenta en DataCite o EZID, y cuál ha  sido seleccionada para el registro de los DOIs para todos los recursos correspondientes en este IPT.***********
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/ipt2/v22/es/IPTAdminOrgs.png' />
 
