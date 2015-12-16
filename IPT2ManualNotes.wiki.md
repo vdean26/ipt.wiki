@@ -197,7 +197,7 @@ La primera vez que el IPT sea ejecutado, se presentarán unos pasos simples para
 ### Configuración del IPT II
 Si el paso inicial de asignación de directorio de datos se realizó correctamente, el IPT presentará una segunda página de instalación (véase imagen de la pantalla a continuación) en la que deberá ser ingresada la información del administrador predeterminado en el IPT, junto con la información acerca del modo en el que debe ser ejecutado y cómo acceder al IPT a través de Internet. A continuación están las explicaciones de los elementos encontrados en la segunda página de instalación:
 
- * Administrador predeterminado - El Administrador predeterminado tendrá un nombre de usuario definido y la autoridad para realizar cambios en todos los aspectos de la instalación del IPT. Puede crear cuentas de usuario adicionales, incluyendo otros administradores que tengan la misma autoridad para hacer cambios. Aunque los administradores pueden ser añadidos y eliminados, el IPT siempre debe tener al menos un responsable asignado. 
+* **Administrador predeterminado** - El Administrador predeterminado tendrá un nombre de usuario definido y la autoridad para realizar cambios en todos los aspectos de la instalación del IPT. Puede crear cuentas de usuario adicionales, incluyendo otros administradores que tengan la misma autoridad para hacer cambios. Aunque los administradores pueden ser añadidos y eliminados, el IPT siempre debe tener al menos un responsable asignado. 
  * **Correo electrónico** - La dirección de correo electrónico completa y activa del administrador predeterminado en la instalación del IPT.
  * **Nombre** - El nombre del administrador predeterminado.
  * **Apellido** - El apellido del administrador predeterminado.
